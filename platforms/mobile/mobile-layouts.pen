@@ -22459,7 +22459,7 @@
                                   "content": "第 3 步，共 3 步"
                                 },
                                 "j:wLOpB": {
-                                  "fill": "$j:color-brand-solid"
+                                  "fill": "$j:color-border-selected"
                                 },
                                 "j:odmpa": {
                                   "enabled": false
@@ -22840,7 +22840,7 @@
                                   "content": "第 3 步，共 3 步"
                                 },
                                 "j:wLOpB": {
-                                  "fill": "$j:color-brand-solid"
+                                  "fill": "$j:color-border-selected"
                                 },
                                 "j:odmpa": {
                                   "enabled": false
@@ -23235,7 +23235,7 @@
                                   "content": "第 3 步，共 3 步"
                                 },
                                 "j:wLOpB": {
-                                  "fill": "$j:color-brand-solid"
+                                  "fill": "$j:color-border-selected"
                                 },
                                 "j:odmpa": {
                                   "enabled": false

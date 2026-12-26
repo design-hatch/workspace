@@ -21728,7 +21728,7 @@
                                   "name": "已选轨道",
                                   "width": 128,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -21843,7 +21843,7 @@
                                   "name": "已选轨道",
                                   "width": 128,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -21862,7 +21862,7 @@
                                     },
                                     "blur": "$shadow-md-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 7,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -22112,7 +22112,7 @@
                                   "name": "已选轨道",
                                   "width": 104,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -22246,7 +22246,7 @@
                                     },
                                     "blur": "$shadow-md-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 7,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -22258,7 +22258,7 @@
                                   "name": "已选轨道",
                                   "width": 104,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -22277,7 +22277,7 @@
                                     },
                                     "blur": "$shadow-md-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 7,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -30737,7 +30737,7 @@
                                           "name": "进度",
                                           "width": 136,
                                           "height": 4,
-                                          "fill": "$color-brand-solid",
+                                          "fill": "$color-border-selected",
                                           "cornerRadius": "$radius-full"
                                         }
                                       ]
@@ -36123,7 +36123,7 @@
                               "name": "指示",
                               "width": 20,
                               "height": 3,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             }
                           ]
@@ -36744,7 +36744,7 @@
                                   "name": "前线",
                                   "width": "fill_container",
                                   "height": 2,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 },
                                 {
                                   "type": "frame",
@@ -36776,7 +36776,7 @@
                                   "name": "后线",
                                   "width": "fill_container",
                                   "height": 2,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 }
                               ]
                             },
@@ -36841,7 +36841,7 @@
                                   "name": "前线",
                                   "width": "fill_container",
                                   "height": 2,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 },
                                 {
                                   "type": "frame",
@@ -37038,7 +37038,7 @@
                                   "name": "前线",
                                   "width": "fill_container",
                                   "height": 2,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 },
                                 {
                                   "type": "frame",
@@ -37165,7 +37165,7 @@
                                   "name": "后线",
                                   "width": 2,
                                   "height": "fill_container",
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 }
                               ]
                             },
@@ -37871,7 +37871,7 @@
                                   "name": "段 1",
                                   "width": "fill_container",
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -37880,7 +37880,7 @@
                                   "name": "段 2",
                                   "width": "fill_container",
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -56887,7 +56887,7 @@
                                   "name": "节点",
                                   "width": 12,
                                   "height": 12,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 },
                                 {
                                   "type": "frame",
@@ -59147,7 +59147,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "只在必须打断用户时使用。按钮文字写清动作，不用“是”和“否”。删除、注销这类不能恢复的操作，确认按钮用实心红的“确认危险”。列表里左滑删除、批量删除在原位确认，不弹对话框。",
+              "content": "只在必须打断用户时使用。按钮文字写清动作，不用“是”和“否”。删除、注销这类不能恢复的操作，确认按钮用实心红的“确认危险”。列表里左滑删除、批量删除在原位确认，不弹对话框。点了以后没成功，对话框不关，原因用错误色写在按钮上面，再点一次就是重试；对话框会盖住轻提示，不用轻提示说。",
               "textGrowth": "fixed-width"
             },
             {
@@ -59162,7 +59162,8 @@
                   "confirm",
                   "danger",
                   "input",
-                  "stacked"
+                  "stacked",
+                  "failed"
                 ]
               },
               "children": [
@@ -59846,6 +59847,151 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e7vAT",
+                      "name": "格 没成功",
+                      "width": 311,
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "x3T43P",
+                          "name": "状态名",
+                          "fill": "$color-text-secondary",
+                          "fontFamily": "$font-family-sans",
+                          "fontSize": "$font-size-xs",
+                          "fontWeight": "normal",
+                          "lineHeight": "$line-height-normal",
+                          "content": "没成功"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Tzyx3",
+                          "name": "failed",
+                          "width": "fill_container",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "$shadow-lg-color",
+                            "offset": {
+                              "x": 0,
+                              "y": "$shadow-lg-y"
+                            },
+                            "blur": "$shadow-lg-blur"
+                          },
+                          "fill": "$color-bg-raised",
+                          "cornerRadius": "$radius-3xl",
+                          "reusable": {
+                            "type": "failed"
+                          },
+                          "layout": "vertical",
+                          "gap": "$space-5",
+                          "padding": [
+                            "$space-6",
+                            "$space-5",
+                            "$space-5",
+                            "$space-5"
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KOdK4",
+                              "name": "内容",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-2",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YxhCu",
+                                  "name": "标题",
+                                  "width": "fill_container",
+                                  "fill": "$color-text-primary",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-xl",
+                                  "fontWeight": "$font-weight-semibold",
+                                  "lineHeight": "$line-height-normal",
+                                  "textAlign": "center",
+                                  "content": "删除 3 个文件？",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "HcqMW",
+                                  "name": "说明",
+                                  "width": "fill_container",
+                                  "fill": "$color-text-secondary",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-md",
+                                  "fontWeight": "normal",
+                                  "lineHeight": "$line-height-normal",
+                                  "textAlign": "center",
+                                  "content": "删除后可在回收站保留 30 天。",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "o3Iuzb",
+                                  "name": "原因",
+                                  "width": "fill_container",
+                                  "fill": "$color-error-text",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-md",
+                                  "fontWeight": "normal",
+                                  "lineHeight": "$line-height-normal",
+                                  "textAlign": "center",
+                                  "content": "没有删除成功，请检查网络后重试",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qDGrJ",
+                              "name": "操作",
+                              "width": "fill_container",
+                              "gap": "$space-3",
+                              "children": [
+                                {
+                                  "id": "yj1qP",
+                                  "type": "ref",
+                                  "ref": "skIh6",
+                                  "name": "次要按钮",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "type": "secondary",
+                                    "size": "lg"
+                                  },
+                                  "descendants": {
+                                    "y2hYp": {
+                                      "content": "取消"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "DB9X8",
+                                  "type": "ref",
+                                  "ref": "skIh6",
+                                  "name": "主要按钮",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "type": "danger-solid",
+                                    "size": "lg"
+                                  },
+                                  "descendants": {
+                                    "IlfrT": {
+                                      "content": "删除"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -60438,7 +60584,7 @@
                                   "name": "进度",
                                   "width": 206,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -60718,7 +60864,7 @@
                               "name": "进度",
                               "width": 64,
                               "height": 64,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "innerRadius": 0.84,
                               "startAngle": 90,
                               "sweepAngle": -216
