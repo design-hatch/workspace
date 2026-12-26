@@ -7428,7 +7428,7 @@
                                       "name": "已完成",
                                       "width": 48,
                                       "height": 4,
-                                      "fill": "$color-brand-solid",
+                                      "fill": "$color-border-selected",
                                       "cornerRadius": "$radius-full"
                                     }
                                   ]
@@ -7735,7 +7735,7 @@
                               "name": "把手",
                               "width": 4,
                               "height": "fill_container",
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             }
                           ]
@@ -7878,7 +7878,7 @@
                               "name": "把手",
                               "width": "fill_container",
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             }
                           ]
@@ -38274,7 +38274,7 @@
                                   "name": "已选轨道",
                                   "width": 106,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -38293,7 +38293,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": "$border-width-thick",
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -38390,7 +38390,7 @@
                                   "name": "已选轨道",
                                   "width": 106,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -38409,7 +38409,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 4,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -38506,7 +38506,7 @@
                                   "name": "已选轨道",
                                   "width": 106,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -38525,7 +38525,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 4,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -38622,7 +38622,7 @@
                                   "name": "已选轨道",
                                   "width": 106,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -38641,7 +38641,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": "$border-width-thick",
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -38897,7 +38897,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": "$border-width-thick",
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -38909,7 +38909,7 @@
                                   "name": "已选轨道",
                                   "width": 89,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -38928,7 +38928,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": "$border-width-thick",
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -39044,7 +39044,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 4,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -39056,7 +39056,7 @@
                                   "name": "已选轨道",
                                   "width": 89,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -39075,7 +39075,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 4,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -39191,7 +39191,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 4,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -39203,7 +39203,7 @@
                                   "name": "已选轨道",
                                   "width": 89,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -39222,7 +39222,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": 4,
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -39338,7 +39338,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": "$border-width-thick",
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -39350,7 +39350,7 @@
                                   "name": "已选轨道",
                                   "width": 89,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -39369,7 +39369,7 @@
                                     },
                                     "blur": "$shadow-sm-blur"
                                   },
-                                  "stroke": "$color-brand-solid",
+                                  "stroke": "$color-border-selected",
                                   "strokeWidth": "$border-width-thick",
                                   "strokeAlignment": "inner",
                                   "fill": "$color-control-knob",
@@ -74156,7 +74156,7 @@
                                       "name": "已完成",
                                       "width": 88,
                                       "height": 4,
-                                      "fill": "$color-brand-solid",
+                                      "fill": "$color-border-selected",
                                       "cornerRadius": "$radius-full"
                                     }
                                   ]
@@ -84156,7 +84156,7 @@
                                   "name": "已完成",
                                   "width": 180,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -84240,7 +84240,7 @@
                                   "name": "已完成",
                                   "width": 96,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -84621,7 +84621,7 @@
                               "name": "弧线",
                               "width": 32,
                               "height": 32,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "innerRadius": 0.8,
                               "startAngle": 90,
                               "sweepAngle": -216

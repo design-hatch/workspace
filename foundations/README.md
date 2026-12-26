@@ -52,6 +52,7 @@
 - 组件和布局不直接引用 `palette-`，否则深色和换肤会失效。
 - 没有边框的浅色底用 `-muted`，如 `color-brand-muted`、`color-error-muted`；带边框的提示用 `-subtle`，它在页面上单独使用时太浅。
 - 选中的描边用 `color-border-selected`，焦点用 `color-border-focus`。不要用 `color-brand-solid` 描边，换成黄色这类亮的品牌色后会看不清。
+- 用品牌色画的细线和小圆点，上面没有文字时也用 `color-border-selected`，不用 `color-brand-solid`：进度条、环形进度、滑块的轨道和圆环、标签页的指示线、步骤条的线、时间线的节点、未读点、轮播的当前点、分栏拖拽条。`color-brand-solid` 在深色的卡片和弹层上、换成亮的品牌色以后都太淡，达不到 3:1。
 - 白底的按钮和输入框靠影子和页面区分，放进白色面板会看不清：按钮改用品牌浅底，输入框改用 `color-bg-sunken` 并去掉影子。
 - 开关的轨道和滑块用 `color-control-off`、`color-control-knob`；评分的星星用 `color-rating-solid`（已选）和 `color-rating-empty`（未选），不随品牌色变化。
 - 相机画面和全屏看图用 `color-bg-media`、`color-bg-media-overlay`、`color-text-on-media`，浅色和深色下相同，也不随品牌色变化。画面明暗不定，文字和图标下面必须垫一层 `color-bg-media-overlay`，不直接压在画面上。

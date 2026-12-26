@@ -30800,7 +30800,7 @@
                               "name": "已选",
                               "width": 120,
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             },
                             {
@@ -30870,7 +30870,7 @@
                               "name": "已选",
                               "width": 120,
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             },
                             {
@@ -30940,7 +30940,7 @@
                               "name": "已选",
                               "width": 120,
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             },
                             {
@@ -31114,7 +31114,7 @@
                               "name": "已选",
                               "width": 108,
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             },
                             {
@@ -31197,7 +31197,7 @@
                               "name": "已选",
                               "width": 108,
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             },
                             {
@@ -31280,7 +31280,7 @@
                               "name": "已选",
                               "width": 108,
                               "height": 4,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             },
                             {
@@ -51360,7 +51360,7 @@
                                       "name": "进度",
                                       "width": 200,
                                       "height": 4,
-                                      "fill": "$color-brand-solid",
+                                      "fill": "$color-border-selected",
                                       "cornerRadius": "$radius-full"
                                     }
                                   ]
@@ -57816,7 +57816,7 @@
                                   "name": "未保存圆点",
                                   "width": 8,
                                   "height": 8,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 }
                               ]
                             }
@@ -64167,7 +64167,7 @@
                                   "name": "进度",
                                   "width": 72,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -66629,7 +66629,7 @@
                               "enabled": false,
                               "width": 6,
                               "height": 6,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -66718,7 +66718,7 @@
                               "enabled": false,
                               "width": 6,
                               "height": 6,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -66807,7 +66807,7 @@
                               "enabled": false,
                               "width": 6,
                               "height": 6,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -66893,7 +66893,7 @@
                               "name": "改动圆点",
                               "width": 6,
                               "height": 6,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -86213,7 +86213,7 @@
                                       "name": "圆点",
                                       "width": 10,
                                       "height": 10,
-                                      "fill": "$color-brand-solid"
+                                      "fill": "$color-border-selected"
                                     }
                                   ]
                                 },
@@ -87496,7 +87496,7 @@
                                       "enabled": false,
                                       "width": 8,
                                       "height": 8,
-                                      "fill": "$color-brand-solid"
+                                      "fill": "$color-border-selected"
                                     }
                                   ]
                                 }
@@ -87632,7 +87632,7 @@
                                       "enabled": false,
                                       "width": 8,
                                       "height": 8,
-                                      "fill": "$color-brand-solid"
+                                      "fill": "$color-border-selected"
                                     }
                                   ]
                                 }
@@ -87769,7 +87769,7 @@
                                       "enabled": false,
                                       "width": 8,
                                       "height": 8,
-                                      "fill": "$color-brand-solid"
+                                      "fill": "$color-border-selected"
                                     }
                                   ]
                                 }
@@ -87901,7 +87901,7 @@
                                       "name": "未读圆点",
                                       "width": 8,
                                       "height": 8,
-                                      "fill": "$color-brand-solid"
+                                      "fill": "$color-border-selected"
                                     }
                                   ]
                                 }
@@ -102498,7 +102498,7 @@
                                   "name": "进度",
                                   "width": 204.8,
                                   "height": 4,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -102719,7 +102719,7 @@
                                   "name": "进度",
                                   "width": 204.8,
                                   "height": 8,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -103000,7 +103000,7 @@
                               "name": "进度",
                               "width": 64,
                               "height": 64,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "innerRadius": 0.82,
                               "startAngle": 90,
                               "sweepAngle": -230.4
@@ -104068,7 +104068,7 @@
                                   "name": "进度",
                                   "width": 240,
                                   "height": 4,
-                                  "fill": "$color-brand-solid"
+                                  "fill": "$color-border-selected"
                                 }
                               ]
                             }
@@ -109390,7 +109390,7 @@
                               "name": "未读点",
                               "width": 8,
                               "height": 8,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -109494,7 +109494,7 @@
                               "opacity": 0,
                               "width": 8,
                               "height": 8,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -109598,7 +109598,7 @@
                               "opacity": 0,
                               "width": 8,
                               "height": 8,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }
@@ -109745,7 +109745,7 @@
                               "name": "未读点",
                               "width": 8,
                               "height": 8,
-                              "fill": "$color-brand-solid"
+                              "fill": "$color-border-selected"
                             }
                           ]
                         }

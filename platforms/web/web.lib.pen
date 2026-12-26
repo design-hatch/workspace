@@ -34829,7 +34829,7 @@
                                       "name": "已完成",
                                       "width": 140,
                                       "height": 4,
-                                      "fill": "$color-brand-solid",
+                                      "fill": "$color-border-selected",
                                       "cornerRadius": "$radius-full"
                                     }
                                   ]
@@ -43657,7 +43657,7 @@
                               "name": "指示线",
                               "width": "fill_container",
                               "height": 2,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "cornerRadius": "$radius-full"
                             }
                           ]
@@ -53816,7 +53816,7 @@
                                   "name": "圆点",
                                   "width": 12,
                                   "height": 12,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -54116,7 +54116,7 @@
                                   "name": "圆点",
                                   "width": 12,
                                   "height": 12,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -55558,7 +55558,7 @@
                                   "name": "点 1",
                                   "width": 24,
                                   "height": 8,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -55715,7 +55715,7 @@
                                   "name": "点 1",
                                   "width": 24,
                                   "height": 8,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 },
                                 {
@@ -68160,7 +68160,7 @@
                                   "name": "进度",
                                   "width": 206,
                                   "height": 6,
-                                  "fill": "$color-brand-solid",
+                                  "fill": "$color-border-selected",
                                   "cornerRadius": "$radius-full"
                                 }
                               ]
@@ -68440,7 +68440,7 @@
                               "name": "进度",
                               "width": 64,
                               "height": 64,
-                              "fill": "$color-brand-solid",
+                              "fill": "$color-border-selected",
                               "innerRadius": 0.84,
                               "startAngle": 90,
                               "sweepAngle": -216
