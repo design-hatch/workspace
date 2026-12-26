@@ -22802,6 +22802,13 @@
                           },
                           "width": "fill_container",
                           "descendants": {
+                            "j:ozfsy": {
+                              "variant": {
+                                "type": "ghost",
+                                "size": "lg",
+                                "state": "disabled"
+                              }
+                            },
                             "j:UrWUG": {
                               "content": "报名"
                             },
@@ -22970,17 +22977,17 @@
                                   "ref": "j:O0Vzl",
                                   "name": "区块标题",
                                   "variant": {
-                                    "action": "text"
+                                    "action": "text-disabled"
                                   },
                                   "width": "fill_container",
                                   "descendants": {
-                                    "j:K4nGK": {
+                                    "j:Kyvqq": {
                                       "content": "参加人"
                                     },
-                                    "j:ikzKq/j:zcu3s": {
+                                    "j:kfBkG/j:NpWaN": {
                                       "content": "修改"
                                     },
-                                    "j:ikzKq/j:fbGld": {
+                                    "j:kfBkG/j:qmyzM": {
                                       "enabled": false
                                     }
                                   }

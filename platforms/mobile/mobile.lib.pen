@@ -45301,7 +45301,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "放在一段内容的上面，说明这一段是什么，用于首页、搜索和详情页。右侧最多放一个操作；设置这类成组的列表用列表分组，不用它。",
+              "content": "放在一段内容的上面，说明这一段是什么，用于首页、搜索和详情页。右侧最多放一个操作，暂时不能点时用“禁用”，例如正在提交时的“修改”；设置这类成组的列表用列表分组，不用它。",
               "textGrowth": "fixed-width"
             },
             {
@@ -45314,6 +45314,7 @@
                 "action": [
                   "none",
                   "text",
+                  "text-disabled",
                   "icon"
                 ]
               },
@@ -45437,6 +45438,79 @@
                                 "fbGld": {
                                   "enabled": true,
                                   "fill": "$color-text-secondary"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TqUkq",
+                      "name": "格 文字操作 · 禁用",
+                      "width": 343,
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "H6GsY",
+                          "name": "状态名",
+                          "fill": "$color-text-secondary",
+                          "fontFamily": "$font-family-sans",
+                          "fontSize": "$font-size-xs",
+                          "fontWeight": "normal",
+                          "lineHeight": "$line-height-normal",
+                          "content": "文字操作 · 禁用"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xutTh",
+                          "name": "text-disabled",
+                          "width": "fill_container",
+                          "height": 32,
+                          "reusable": {
+                            "action": "text-disabled"
+                          },
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Kyvqq",
+                              "name": "标题",
+                              "width": "fill_container",
+                              "fill": "$color-text-primary",
+                              "fontFamily": "$font-family-sans",
+                              "fontSize": "$font-size-xl",
+                              "fontWeight": "$font-weight-semibold",
+                              "lineHeight": "$line-height-normal",
+                              "content": "为你推荐",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "id": "kfBkG",
+                              "type": "ref",
+                              "ref": "skIh6",
+                              "name": "操作",
+                              "gap": "$space-0-5",
+                              "padding": 0,
+                              "variant": {
+                                "type": "ghost",
+                                "size": "sm",
+                                "state": "disabled"
+                              },
+                              "descendants": {
+                                "NpWaN": {
+                                  "fill": "$color-text-disabled",
+                                  "content": "全部",
+                                  "fontSize": "$font-size-md",
+                                  "fontWeight": "normal"
+                                },
+                                "qmyzM": {
+                                  "enabled": true,
+                                  "fill": "$color-text-disabled"
                                 }
                               }
                             }
@@ -63407,7 +63481,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "形状和真实内容一致，内容到了直接替换。加载失败时换成错误提示，不要一直显示。",
+              "content": "形状和真实内容一致，内容到了直接替换。加载失败时换成错误提示，不要一直显示。“详情”自带头图和左右留白，铺满整页，顶部栏用“封面图上”盖在它上面。",
               "textGrowth": "fixed-width"
             },
             {
@@ -63421,7 +63495,8 @@
                   "text",
                   "list",
                   "card",
-                  "grid"
+                  "grid",
+                  "detail"
                 ]
               },
               "children": [
@@ -63818,6 +63893,179 @@
                                   "height": 104,
                                   "fill": "$color-bg-pressed",
                                   "cornerRadius": "$radius-2xl"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Jgaux",
+                  "name": "行 2",
+                  "gap": "$space-8",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FhEvL",
+                      "name": "格 详情",
+                      "width": 375,
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "O0SNa3",
+                          "name": "状态名",
+                          "fill": "$color-text-secondary",
+                          "fontFamily": "$font-family-sans",
+                          "fontSize": "$font-size-xs",
+                          "fontWeight": "normal",
+                          "lineHeight": "$line-height-normal",
+                          "content": "详情，铺满整页"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VzWRT",
+                          "name": "detail",
+                          "width": "fill_container",
+                          "reusable": {
+                            "type": "detail"
+                          },
+                          "layout": "vertical",
+                          "gap": -24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "OHW4P",
+                              "name": "图片",
+                              "width": "fill_container",
+                              "height": 320,
+                              "fill": "$color-bg-pressed"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "n6NmFm",
+                              "name": "内容",
+                              "width": "fill_container",
+                              "fill": "$color-bg-page",
+                              "cornerRadius": [
+                                "$radius-3xl",
+                                "$radius-3xl",
+                                0,
+                                0
+                              ],
+                              "layout": "vertical",
+                              "gap": "$space-6",
+                              "padding": [
+                                "$space-5",
+                                "$space-4",
+                                0,
+                                "$space-4"
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "cbVTX",
+                                  "name": "标题区",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-3",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "M9SA73",
+                                      "name": "标签",
+                                      "gap": "$space-2",
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "THwoq",
+                                          "name": "标签 1",
+                                          "width": 40,
+                                          "height": 24,
+                                          "fill": "$color-bg-pressed",
+                                          "cornerRadius": "$radius-full"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "faStW",
+                                          "name": "标签 2",
+                                          "width": 40,
+                                          "height": 24,
+                                          "fill": "$color-bg-pressed",
+                                          "cornerRadius": "$radius-full"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "buyuz",
+                                      "name": "标题",
+                                      "width": 240,
+                                      "height": 32,
+                                      "fill": "$color-bg-pressed",
+                                      "cornerRadius": "$radius-sm"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "uAq22",
+                                      "name": "信息",
+                                      "width": "fill_container",
+                                      "height": 240,
+                                      "fill": "$color-bg-pressed",
+                                      "cornerRadius": "$radius-2xl"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "W7j9XA",
+                                  "name": "介绍",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-3",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "mXtyP",
+                                      "name": "小标题",
+                                      "width": 80,
+                                      "height": 20,
+                                      "fill": "$color-bg-pressed",
+                                      "cornerRadius": "$radius-sm"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "v6s33",
+                                      "name": "行 1",
+                                      "width": "fill_container",
+                                      "height": 14,
+                                      "fill": "$color-bg-pressed",
+                                      "cornerRadius": "$radius-sm"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "AD8jk",
+                                      "name": "行 2",
+                                      "width": "fill_container",
+                                      "height": 14,
+                                      "fill": "$color-bg-pressed",
+                                      "cornerRadius": "$radius-sm"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "P9Con",
+                                      "name": "行 3",
+                                      "width": 220,
+                                      "height": 14,
+                                      "fill": "$color-bg-pressed",
+                                      "cornerRadius": "$radius-sm"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -65380,7 +65628,7 @@
           "type": "frame",
           "id": "ICOho",
           "x": 1800,
-          "y": 2779,
+          "y": 3587,
           "name": "整页状态",
           "theme": {
             "mode": "light"
@@ -65413,7 +65661,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "整页没有内容可显示，或操作有了结果时使用，放在内容区中间偏上。标题说清发生了什么，说明写下一步怎么做，按钮直接写动作。",
+              "content": "整页没有内容可显示，或操作有了结果时使用，放在内容区中间偏上。标题说清发生了什么，说明写下一步怎么做，按钮直接写动作。等了太久没有回应用“超时”，和服务出错的“加载失败”分开。",
               "textGrowth": "fixed-width"
             },
             {
@@ -65427,6 +65675,7 @@
                   "empty",
                   "offline",
                   "error",
+                  "timeout",
                   "forbidden",
                   "success",
                   "failed",
@@ -66464,6 +66713,153 @@
                                   "descendants": {
                                     "TcpAj": {
                                       "content": "刷新状态"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I9WXFO",
+                      "name": "格 超时",
+                      "width": 343,
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WF1eR",
+                          "name": "状态名",
+                          "fill": "$color-text-secondary",
+                          "fontFamily": "$font-family-sans",
+                          "fontSize": "$font-size-xs",
+                          "fontWeight": "normal",
+                          "lineHeight": "$line-height-normal",
+                          "content": "超时"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Rv8wX",
+                          "name": "timeout",
+                          "width": "fill_container",
+                          "reusable": {
+                            "type": "timeout"
+                          },
+                          "layout": "vertical",
+                          "gap": "$space-6",
+                          "padding": [
+                            "$space-6",
+                            "$space-4"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CYh5R",
+                              "name": "图标底",
+                              "width": 96,
+                              "height": 96,
+                              "fill": "$color-bg-sunken",
+                              "cornerRadius": "$radius-full",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "B2fsT",
+                                  "name": "图标",
+                                  "width": 40,
+                                  "height": 40,
+                                  "library": "lucide",
+                                  "icon": "clock-alert",
+                                  "fill": "$color-text-secondary"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "T5AWa",
+                              "name": "内容",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-4"
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r8WYv0",
+                                  "name": "标题",
+                                  "width": "fill_container",
+                                  "fill": "$color-text-primary",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-xl",
+                                  "fontWeight": "$font-weight-semibold",
+                                  "lineHeight": "$line-height-normal",
+                                  "textAlign": "center",
+                                  "content": "内容没有加载出来",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "P9Twby",
+                                  "name": "说明",
+                                  "width": "fill_container",
+                                  "fill": "$color-text-secondary",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-md",
+                                  "fontWeight": "normal",
+                                  "lineHeight": "$line-height-normal",
+                                  "textAlign": "center",
+                                  "content": "可能是网络太慢，换个网络后重试。",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FJlEp",
+                              "name": "操作",
+                              "width": 200,
+                              "layout": "vertical",
+                              "gap": "$space-2",
+                              "children": [
+                                {
+                                  "id": "qgXTj",
+                                  "type": "ref",
+                                  "ref": "skIh6",
+                                  "name": "主要按钮",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "type": "primary",
+                                    "size": "lg"
+                                  },
+                                  "descendants": {
+                                    "rM6gZ": {
+                                      "content": "重试"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "RiOCy",
+                                  "type": "ref",
+                                  "ref": "skIh6",
+                                  "name": "次要按钮",
+                                  "enabled": false,
+                                  "width": "fill_container(0)",
+                                  "variant": {
+                                    "type": "ghost",
+                                    "size": "lg"
+                                  },
+                                  "descendants": {
+                                    "TcpAj": {
+                                      "content": "次要操作"
                                     }
                                   }
                                 }
