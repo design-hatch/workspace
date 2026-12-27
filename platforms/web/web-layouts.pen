@@ -32285,6 +32285,443 @@
                 },
                 {
                   "type": "frame",
+                  "id": "pVdaR",
+                  "name": "格 找回密码 · 已发送 · 桌面",
+                  "width": 1440,
+                  "layout": "vertical",
+                  "gap": "$s:space-3",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ta348",
+                      "name": "状态名",
+                      "fill": "$s:color-text-primary",
+                      "fontFamily": "$s:font-family-sans",
+                      "fontSize": "$s:font-size-xl",
+                      "fontWeight": "$s:font-weight-semibold",
+                      "lineHeight": "$s:line-height-normal",
+                      "content": "找回密码 · 已发送 · 桌面"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z53sqI",
+                      "name": "账号_找回密码 · 已发送 · 桌面",
+                      "width": 1440,
+                      "fill": "$s:color-bg-page",
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nnffw",
+                          "name": "账号页",
+                          "width": "fill_container",
+                          "height": 960,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "r1J9z",
+                              "name": "简单页头",
+                              "width": "fill_container",
+                              "height": 72,
+                              "padding": [
+                                0,
+                                "$s:space-8"
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "krcyU",
+                                  "type": "ref",
+                                  "ref": "s:C8JV7",
+                                  "name": "标志",
+                                  "variant": {
+                                    "type": "full",
+                                    "tone": "default"
+                                  }
+                                },
+                                {
+                                  "id": "TiXN5",
+                                  "type": "ref",
+                                  "ref": "s:o0qlK",
+                                  "name": "返回首页",
+                                  "variant": {
+                                    "type": "muted",
+                                    "state": "default"
+                                  },
+                                  "descendants": {
+                                    "s:vrRb5": {
+                                      "content": "返回首页"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "HJ5zT",
+                              "name": "中间",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "padding": [
+                                0,
+                                0,
+                                "$s:space-20",
+                                0
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "yOBXL",
+                                  "name": "表单卡片",
+                                  "width": 440,
+                                  "effect": {
+                                    "type": "shadow",
+                                    "shadowType": "outer",
+                                    "color": "$s:shadow-sm-color",
+                                    "offset": {
+                                      "x": 0,
+                                      "y": "$s:shadow-sm-y"
+                                    },
+                                    "blur": "$s:shadow-sm-blur"
+                                  },
+                                  "fill": "$s:color-bg-surface",
+                                  "cornerRadius": "$s:radius-3xl",
+                                  "layout": "vertical",
+                                  "gap": "$s:space-6",
+                                  "padding": "$s:space-10",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "jM4n7",
+                                      "name": "文字组",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$s:space-2",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "owuW5",
+                                          "name": "标题",
+                                          "width": "fill_container",
+                                          "fill": "$s:color-text-primary",
+                                          "fontFamily": "$s:font-family-sans",
+                                          "fontSize": "$s:font-size-3xl",
+                                          "fontWeight": "$s:font-weight-bold",
+                                          "lineHeight": "$s:line-height-snug",
+                                          "content": "链接已发送",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "XrYaT",
+                                          "name": "说明",
+                                          "width": "fill_container",
+                                          "fill": "$s:color-text-secondary",
+                                          "fontFamily": "$s:font-family-sans",
+                                          "fontSize": "$s:font-size-lg",
+                                          "fontWeight": "normal",
+                                          "lineHeight": "$s:line-height-normal",
+                                          "content": "如果 name@example.com 注册过账号，几分钟内会收到重设密码的链接，30 分钟内有效。没看到的话，找一下垃圾邮件。",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "nhRni",
+                                      "type": "ref",
+                                      "ref": "s:XYC5I",
+                                      "name": "再发一次",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "type": "secondary",
+                                        "size": "xl"
+                                      },
+                                      "descendants": {
+                                        "s:vOrwt": {
+                                          "content": "没收到，再发一次"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "aTypB",
+                                      "name": "换个入口",
+                                      "width": "fill_container",
+                                      "gap": "$s:space-2",
+                                      "justifyContent": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "U6Mobp",
+                                          "name": "文字",
+                                          "fill": "$s:color-text-secondary",
+                                          "fontFamily": "$s:font-family-sans",
+                                          "fontSize": "$s:font-size-md",
+                                          "fontWeight": "normal",
+                                          "lineHeight": "$s:line-height-normal",
+                                          "content": "想起来了？"
+                                        },
+                                        {
+                                          "id": "gqPD0",
+                                          "type": "ref",
+                                          "ref": "s:o0qlK",
+                                          "name": "返回登录",
+                                          "variant": {
+                                            "type": "inline",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "s:LnBld": {
+                                              "content": "返回登录",
+                                              "fontSize": "$s:font-size-md"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "uA0Uv",
+                      "name": "状态说明",
+                      "width": "fill_container",
+                      "fill": "$s:color-text-secondary",
+                      "fontFamily": "$s:font-family-sans",
+                      "fontSize": "$s:font-size-md",
+                      "fontWeight": "normal",
+                      "lineHeight": "$s:line-height-normal",
+                      "content": "发出去以后原地换成说明，不跳走。不管邮箱有没有注册过都这样写，不透露账号在不在；“再发一次”回到上一步，邮箱还留着。",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "I6fq3y",
+                  "name": "格 找回密码 · 已发送 · 手机",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$s:space-3",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jyIUv",
+                      "name": "状态名",
+                      "fill": "$s:color-text-primary",
+                      "fontFamily": "$s:font-family-sans",
+                      "fontSize": "$s:font-size-xl",
+                      "fontWeight": "$s:font-weight-semibold",
+                      "lineHeight": "$s:line-height-normal",
+                      "content": "找回密码 · 已发送 · 手机"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kJ3lj",
+                      "name": "账号_找回密码 · 已发送 · 手机",
+                      "width": 375,
+                      "fill": "$s:color-bg-page",
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "y7QLE",
+                          "name": "账号页",
+                          "width": "fill_container",
+                          "height": 812,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "m4h5nI",
+                              "name": "简单页头",
+                              "width": "fill_container",
+                              "height": 56,
+                              "padding": [
+                                0,
+                                "$s:space-4"
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "A9EPju",
+                                  "type": "ref",
+                                  "ref": "s:C8JV7",
+                                  "name": "标志",
+                                  "variant": {
+                                    "type": "full",
+                                    "tone": "default"
+                                  }
+                                },
+                                {
+                                  "id": "jY6r4",
+                                  "type": "ref",
+                                  "ref": "s:o0qlK",
+                                  "name": "返回首页",
+                                  "variant": {
+                                    "type": "muted",
+                                    "state": "default"
+                                  },
+                                  "descendants": {
+                                    "s:vrRb5": {
+                                      "content": "返回首页"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "KoZpw",
+                              "name": "中间",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "padding": [
+                                "$s:space-10",
+                                "$s:space-4",
+                                0,
+                                "$s:space-4"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "E4gDP",
+                                  "name": "表单",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$s:space-6",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "RAW1W",
+                                      "name": "文字组",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$s:space-2",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "rCy11",
+                                          "name": "标题",
+                                          "width": "fill_container",
+                                          "fill": "$s:color-text-primary",
+                                          "fontFamily": "$s:font-family-sans",
+                                          "fontSize": "$s:font-size-4xl",
+                                          "fontWeight": "$s:font-weight-bold",
+                                          "lineHeight": "$s:line-height-snug",
+                                          "content": "链接已发送",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "G5aoSX",
+                                          "name": "说明",
+                                          "width": "fill_container",
+                                          "fill": "$s:color-text-secondary",
+                                          "fontFamily": "$s:font-family-sans",
+                                          "fontSize": "$s:font-size-lg",
+                                          "fontWeight": "normal",
+                                          "lineHeight": "$s:line-height-normal",
+                                          "content": "如果 name@example.com 注册过账号，几分钟内会收到重设密码的链接，30 分钟内有效。没看到的话，找一下垃圾邮件。",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "XHDF7",
+                                      "type": "ref",
+                                      "ref": "s:XYC5I",
+                                      "name": "再发一次",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "type": "secondary",
+                                        "size": "xl"
+                                      },
+                                      "descendants": {
+                                        "s:vOrwt": {
+                                          "content": "没收到，再发一次"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "v1BK8U",
+                                      "name": "换个入口",
+                                      "width": "fill_container",
+                                      "gap": "$s:space-2",
+                                      "justifyContent": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "dV2rp",
+                                          "name": "文字",
+                                          "fill": "$s:color-text-secondary",
+                                          "fontFamily": "$s:font-family-sans",
+                                          "fontSize": "$s:font-size-md",
+                                          "fontWeight": "normal",
+                                          "lineHeight": "$s:line-height-normal",
+                                          "content": "想起来了？"
+                                        },
+                                        {
+                                          "id": "BFzEO",
+                                          "type": "ref",
+                                          "ref": "s:o0qlK",
+                                          "name": "返回登录",
+                                          "variant": {
+                                            "type": "inline",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "s:LnBld": {
+                                              "content": "返回登录",
+                                              "fontSize": "$s:font-size-md"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Jh37Z",
+              "name": "屏幕",
+              "gap": "$s:space-16",
+              "padding": [
+                "$s:space-4",
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
                   "id": "GQgTU",
                   "name": "格 找回密码 · 设新密码 · 桌面",
                   "width": 1440,
