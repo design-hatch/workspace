@@ -6521,7 +6521,7 @@
                               "id": "AFVcq",
                               "type": "ref",
                               "ref": "w:g7cQr",
-                              "name": "菜单项 显示侧边栏",
+                              "name": "菜单项 显示侧边栏(S)",
                               "variant": {
                                 "type": "check",
                                 "state": "default"
@@ -6532,7 +6532,7 @@
                                   "icon": "check"
                                 },
                                 "w:yDJW0": {
-                                  "content": "显示侧边栏"
+                                  "content": "显示侧边栏(S)"
                                 },
                                 "w:U3deW": {
                                   "content": "Ctrl+B"
@@ -6543,7 +6543,7 @@
                               "id": "uFcOX",
                               "type": "ref",
                               "ref": "w:g7cQr",
-                              "name": "菜单项 显示检查器",
+                              "name": "菜单项 显示检查器(I)",
                               "variant": {
                                 "type": "action",
                                 "state": "hover"
@@ -6554,7 +6554,7 @@
                                   "opacity": 0
                                 },
                                 "w:XHNUm": {
-                                  "content": "显示检查器"
+                                  "content": "显示检查器(I)"
                                 },
                                 "w:T9JaR": {
                                   "content": "Ctrl+Alt+I"
@@ -6565,7 +6565,7 @@
                               "id": "ocucF",
                               "type": "ref",
                               "ref": "w:g7cQr",
-                              "name": "菜单项 显示状态栏",
+                              "name": "菜单项 显示状态栏(B)",
                               "variant": {
                                 "type": "check",
                                 "state": "default"
@@ -6576,7 +6576,7 @@
                                   "icon": "check"
                                 },
                                 "w:yDJW0": {
-                                  "content": "显示状态栏"
+                                  "content": "显示状态栏(B)"
                                 },
                                 "w:U3deW": {
                                   "enabled": false
@@ -6607,7 +6607,7 @@
                               "id": "RthY0",
                               "type": "ref",
                               "ref": "w:g7cQr",
-                              "name": "菜单项 放大",
+                              "name": "菜单项 放大(Z)",
                               "variant": {
                                 "type": "action",
                                 "state": "default"
@@ -6618,7 +6618,7 @@
                                   "opacity": 0
                                 },
                                 "w:Luw6b": {
-                                  "content": "放大"
+                                  "content": "放大(Z)"
                                 },
                                 "w:h24IrO": {
                                   "content": "Ctrl++"
@@ -6629,7 +6629,7 @@
                               "id": "xHokk",
                               "type": "ref",
                               "ref": "w:g7cQr",
-                              "name": "菜单项 缩小",
+                              "name": "菜单项 缩小(O)",
                               "variant": {
                                 "type": "action",
                                 "state": "default"
@@ -6640,7 +6640,7 @@
                                   "opacity": 0
                                 },
                                 "w:Luw6b": {
-                                  "content": "缩小"
+                                  "content": "缩小(O)"
                                 },
                                 "w:h24IrO": {
                                   "content": "Ctrl+-"
@@ -6671,7 +6671,7 @@
                               "id": "OEAej",
                               "type": "ref",
                               "ref": "w:g7cQr",
-                              "name": "菜单项 进入全屏",
+                              "name": "菜单项 进入全屏(F)",
                               "variant": {
                                 "type": "action",
                                 "state": "default"
@@ -6682,7 +6682,7 @@
                                   "opacity": 0
                                 },
                                 "w:Luw6b": {
-                                  "content": "进入全屏"
+                                  "content": "进入全屏(F)"
                                 },
                                 "w:h24IrO": {
                                   "content": "F11"
