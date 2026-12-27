@@ -7589,32 +7589,17 @@
                       "name": "启动_欢迎页",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 800,
                       "height": 520,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "content": "欢迎"
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -8064,32 +8049,17 @@
                       "name": "启动_首次引导_1",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 800,
                       "height": 520,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -8331,32 +8301,17 @@
                       "name": "启动_首次引导_3",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 800,
                       "height": 520,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -8819,32 +8774,17 @@
                       "name": "账号_登录",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 440,
                       "height": 640,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -9167,32 +9107,17 @@
                       "name": "账号_密码错误",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 440,
                       "height": 640,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -9508,32 +9433,17 @@
                       "name": "账号_等待浏览器",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 440,
                       "height": 640,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -20325,7 +20235,8 @@
                       "name": "偏好设置_常规",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "off"
+                        "titlebar": "off",
+                        "resizable": "off"
                       },
                       "width": 880,
                       "height": 640,
@@ -20344,10 +20255,11 @@
                               },
                               "height": "fill_container",
                               "descendants": {
-                                "w:LDDqa/w:IuyYF": {
+                                "w:LDDqa": {
                                   "variant": {
-                                    "action": "zoom",
-                                    "state": "inactive"
+                                    "platform": "mac",
+                                    "state": "default",
+                                    "resizable": "off"
                                   }
                                 },
                                 "w:g2SioS": {
@@ -20759,7 +20671,8 @@
                       "name": "偏好设置_快捷键",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "off"
+                        "titlebar": "off",
+                        "resizable": "off"
                       },
                       "width": 880,
                       "height": 640,
@@ -20778,10 +20691,11 @@
                               },
                               "height": "fill_container",
                               "descendants": {
-                                "w:LDDqa/w:IuyYF": {
+                                "w:LDDqa": {
                                   "variant": {
-                                    "action": "zoom",
-                                    "state": "inactive"
+                                    "platform": "mac",
+                                    "state": "default",
+                                    "resizable": "off"
                                   }
                                 },
                                 "w:g2SioS": {
@@ -21317,7 +21231,8 @@
                       "name": "偏好设置_搜索设置",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "off"
+                        "titlebar": "off",
+                        "resizable": "off"
                       },
                       "width": 880,
                       "height": 640,
@@ -21336,10 +21251,11 @@
                               },
                               "height": "fill_container",
                               "descendants": {
-                                "w:LDDqa/w:IuyYF": {
+                                "w:LDDqa": {
                                   "variant": {
-                                    "action": "zoom",
-                                    "state": "inactive"
+                                    "platform": "mac",
+                                    "state": "default",
+                                    "resizable": "off"
                                   }
                                 },
                                 "w:g2SioS": {
@@ -23143,32 +23059,17 @@
                       "name": "系统_有新版本",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 520,
                       "height": 440,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -23527,32 +23428,17 @@
                       "name": "系统_正在下载",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 520,
                       "height": 440,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -23916,32 +23802,17 @@
                       "name": "系统_关于",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 320,
                       "height": 400,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -24144,32 +24015,17 @@
                       "name": "系统_权限引导",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 560,
                       "height": 496,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
@@ -24687,32 +24543,17 @@
                       "name": "系统_恢复",
                       "variant": {
                         "platform": "mac",
-                        "titlebar": "on"
+                        "titlebar": "on",
+                        "resizable": "off"
                       },
                       "width": 520,
                       "height": 440,
                       "theme": {},
                       "descendants": {
-                        "w:Y0A6Ul": {
-                          "variant": {
-                            "platform": "mac",
-                            "type": "title",
-                            "state": "active"
-                          }
-                        },
-                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
-                          "variant": {
-                            "action": "zoom",
-                            "state": "inactive"
-                          }
-                        },
-                        "w:Y0A6Ul/w:wm5ez": {
+                        "w:d2DFJ/w:wm5ez": {
                           "enabled": false
                         },
-                        "w:Y0A6Ul/w:xWnjI": {
-                          "enabled": false
-                        },
-                        "w:jcCcM": {
+                        "w:s23gq": {
                           "children": [
                             {
                               "type": "frame",
