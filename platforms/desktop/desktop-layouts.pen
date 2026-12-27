@@ -7602,6 +7602,12 @@
                             "state": "active"
                           }
                         },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
+                          }
+                        },
                         "w:Y0A6Ul/w:wm5ez": {
                           "content": "欢迎"
                         },
@@ -8071,6 +8077,12 @@
                             "state": "active"
                           }
                         },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
+                          }
+                        },
                         "w:Y0A6Ul/w:wm5ez": {
                           "enabled": false
                         },
@@ -8330,6 +8342,12 @@
                             "platform": "mac",
                             "type": "title",
                             "state": "active"
+                          }
+                        },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
                           }
                         },
                         "w:Y0A6Ul/w:wm5ez": {
@@ -8814,6 +8832,12 @@
                             "state": "active"
                           }
                         },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
+                          }
+                        },
                         "w:Y0A6Ul/w:wm5ez": {
                           "enabled": false
                         },
@@ -8927,17 +8951,24 @@
                                           "ref": "w:L7KljT",
                                           "name": "文本框 邮箱",
                                           "variant": {
-                                            "state": "empty"
+                                            "state": "focus"
                                           },
                                           "width": "fill_container",
                                           "descendants": {
-                                            "w:IRHLi": {
+                                            "w:oWRzs": {
                                               "content": "邮箱"
                                             },
-                                            "w:l3JRx": {
-                                              "content": "请输入邮箱"
+                                            "w:Og1UW": {
+                                              "content": "请输入邮箱",
+                                              "fill": "$w:color-text-secondary"
                                             },
-                                            "w:l7m5eh": {
+                                            "w:jSrXg": {
+                                              "enabled": false
+                                            },
+                                            "w:yHYzZ": {
+                                              "enabled": false
+                                            },
+                                            "w:Eq99h": {
                                               "enabled": false
                                             }
                                           }
@@ -9147,6 +9178,12 @@
                             "platform": "mac",
                             "type": "title",
                             "state": "active"
+                          }
+                        },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
                           }
                         },
                         "w:Y0A6Ul/w:wm5ez": {
@@ -9440,7 +9477,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "错误写在输入框下面，保留邮箱，光标回到密码框并全选。大写锁定打开时也在这里提醒。",
+                      "content": "错误写在输入框下面，保留邮箱，光标回到密码框并全选。这时描边是焦点色，错误文字还在；图上画的是离开密码框以后的样子。大写锁定打开时也在这里提醒。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -9482,6 +9519,12 @@
                             "platform": "mac",
                             "type": "title",
                             "state": "active"
+                          }
+                        },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
                           }
                         },
                         "w:Y0A6Ul/w:wm5ez": {
@@ -20301,6 +20344,12 @@
                               },
                               "height": "fill_container",
                               "descendants": {
+                                "w:LDDqa/w:IuyYF": {
+                                  "variant": {
+                                    "action": "zoom",
+                                    "state": "inactive"
+                                  }
+                                },
                                 "w:g2SioS": {
                                   "enabled": false
                                 },
@@ -20729,6 +20778,12 @@
                               },
                               "height": "fill_container",
                               "descendants": {
+                                "w:LDDqa/w:IuyYF": {
+                                  "variant": {
+                                    "action": "zoom",
+                                    "state": "inactive"
+                                  }
+                                },
                                 "w:g2SioS": {
                                   "enabled": false
                                 },
@@ -21281,6 +21336,12 @@
                               },
                               "height": "fill_container",
                               "descendants": {
+                                "w:LDDqa/w:IuyYF": {
+                                  "variant": {
+                                    "action": "zoom",
+                                    "state": "inactive"
+                                  }
+                                },
                                 "w:g2SioS": {
                                   "enabled": false
                                 },
@@ -23095,6 +23156,12 @@
                             "state": "active"
                           }
                         },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
+                          }
+                        },
                         "w:Y0A6Ul/w:wm5ez": {
                           "enabled": false
                         },
@@ -23471,6 +23538,12 @@
                             "platform": "mac",
                             "type": "title",
                             "state": "active"
+                          }
+                        },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
                           }
                         },
                         "w:Y0A6Ul/w:wm5ez": {
@@ -23856,6 +23929,12 @@
                             "state": "active"
                           }
                         },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
+                          }
+                        },
                         "w:Y0A6Ul/w:wm5ez": {
                           "enabled": false
                         },
@@ -24076,6 +24155,12 @@
                             "platform": "mac",
                             "type": "title",
                             "state": "active"
+                          }
+                        },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
                           }
                         },
                         "w:Y0A6Ul/w:wm5ez": {
@@ -24613,6 +24698,12 @@
                             "platform": "mac",
                             "type": "title",
                             "state": "active"
+                          }
+                        },
+                        "w:Y0A6Ul/w:XQtCe/w:IuyYF": {
+                          "variant": {
+                            "action": "zoom",
+                            "state": "inactive"
                           }
                         },
                         "w:Y0A6Ul/w:wm5ez": {
