@@ -31378,7 +31378,7 @@
           "theme": {
             "j:mode": "light"
           },
-          "width": 3883,
+          "width": 4290,
           "fill": "$j:color-bg-page",
           "layout": "vertical",
           "gap": "$j:space-1",
@@ -31421,7 +31421,7 @@
           "theme": {
             "j:mode": "light"
           },
-          "width": 1848,
+          "width": 2255,
           "fill": "$j:color-bg-surface",
           "layout": "vertical",
           "gap": "$j:space-4",
@@ -32087,7 +32087,458 @@
                       "fontSize": "$j:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$j:line-height-normal",
-                      "content": "点一下收起所有按钮，再点一下恢复。双击或双指放大，放大以后可以拖动看细节。",
+                      "content": "点一下收起所有按钮，再点一下恢复。双击或双指放大，按钮也会收起，放大以后可以拖动看细节。",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UCw50",
+                  "name": "格 往下拖关闭",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$j:space-3",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KA23G",
+                      "name": "状态名",
+                      "fill": "$j:color-text-primary",
+                      "fontFamily": "$j:font-family-sans",
+                      "fontSize": "$j:font-size-xl",
+                      "fontWeight": "$j:font-weight-semibold",
+                      "lineHeight": "$j:line-height-normal",
+                      "content": "往下拖关闭"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qd0ii",
+                      "name": "媒体_往下拖关闭",
+                      "width": 375,
+                      "height": 812,
+                      "fill": "$j:color-bg-page",
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ll3qO",
+                          "x": 0,
+                          "y": 0,
+                          "name": "原来的页面",
+                          "width": 375,
+                          "height": 812,
+                          "fill": "$j:color-bg-page",
+                          "layout": "vertical",
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "fhSdZ",
+                              "x": 0,
+                              "y": 118,
+                              "name": "内容",
+                              "layoutPosition": "absolute",
+                              "width": 375,
+                              "layout": "vertical",
+                              "gap": "$j:space-3",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "t0Jafu",
+                                  "name": "资料",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$j:space-5",
+                                  "padding": [
+                                    "$j:space-1",
+                                    "$j:space-4",
+                                    0,
+                                    "$j:space-4"
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "nko6O",
+                                      "name": "名片",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$j:space-2",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "z8cOI3",
+                                          "type": "ref",
+                                          "ref": "j:hanAv",
+                                          "name": "头像",
+                                          "variant": {
+                                            "type": "text",
+                                            "size": "xl"
+                                          },
+                                          "descendants": {
+                                            "j:jyi6e": {
+                                              "content": "林"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "rrGG7",
+                                          "name": "名字",
+                                          "fill": "$j:color-text-primary",
+                                          "fontFamily": "$j:font-family-sans",
+                                          "fontSize": "$j:font-size-3xl",
+                                          "fontWeight": "$j:font-weight-bold",
+                                          "lineHeight": "$j:line-height-snug",
+                                          "content": "小林"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "NTJcl",
+                                          "name": "简介",
+                                          "width": "fill_container",
+                                          "fill": "$j:color-text-secondary",
+                                          "fontFamily": "$j:font-family-sans",
+                                          "fontSize": "$j:font-size-md",
+                                          "fontWeight": "normal",
+                                          "lineHeight": "$j:line-height-normal",
+                                          "textAlign": "center",
+                                          "content": "喜欢走路和做饭，周末多半在路上。",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "IH7vC",
+                                      "type": "ref",
+                                      "ref": "j:HV1oY",
+                                      "name": "统计组",
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "j:D8PlRS": {
+                                          "variant": {
+                                            "trend": "none"
+                                          }
+                                        },
+                                        "j:D8PlRS/j:Gj1wt": {
+                                          "content": "128"
+                                        },
+                                        "j:D8PlRS/j:VFn5C": {
+                                          "enabled": false
+                                        },
+                                        "j:D8PlRS/j:e8yxY": {
+                                          "content": "关注"
+                                        },
+                                        "j:cXxiB": {
+                                          "variant": {
+                                            "trend": "none"
+                                          }
+                                        },
+                                        "j:cXxiB/j:Gj1wt": {
+                                          "content": "2,046"
+                                        },
+                                        "j:cXxiB/j:VFn5C": {
+                                          "enabled": false
+                                        },
+                                        "j:cXxiB/j:e8yxY": {
+                                          "content": "粉丝"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "IsM7A",
+                                      "name": "操作",
+                                      "width": "fill_container",
+                                      "gap": "$j:space-3",
+                                      "children": [
+                                        {
+                                          "id": "w7r4mJ",
+                                          "type": "ref",
+                                          "ref": "j:skIh6",
+                                          "name": "关注按钮",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "type": "primary",
+                                            "size": "lg",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "j:rM6gZ": {
+                                              "content": "关注"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "lJTR3",
+                                          "type": "ref",
+                                          "ref": "j:skIh6",
+                                          "name": "发消息按钮",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "type": "elevated",
+                                            "size": "lg",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "j:dJoFw": {
+                                              "content": "发消息"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "w1mXs3",
+                                  "type": "ref",
+                                  "ref": "j:QV3zb",
+                                  "name": "标签页",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "type": "fixed"
+                                  },
+                                  "descendants": {
+                                    "j:wCBL2": {
+                                      "variant": {
+                                        "state": "active"
+                                      }
+                                    },
+                                    "j:wCBL2/j:HSOSm": {
+                                      "content": "动态"
+                                    },
+                                    "j:xxCa9": {
+                                      "variant": {
+                                        "state": "inactive"
+                                      }
+                                    },
+                                    "j:xxCa9/j:T2aA6x": {
+                                      "content": "相册"
+                                    },
+                                    "j:QYUGj": {
+                                      "variant": {
+                                        "state": "inactive"
+                                      }
+                                    },
+                                    "j:QYUGj/j:T2aA6x": {
+                                      "content": "收藏"
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "vRYH4",
+                                  "name": "动态",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$j:space-3",
+                                  "padding": [
+                                    "$j:space-1",
+                                    "$j:space-4"
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "teMKr",
+                                      "name": "动态",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$j:space-3",
+                                      "children": [
+                                        {
+                                          "id": "cMXid",
+                                          "type": "ref",
+                                          "ref": "j:PewnG",
+                                          "name": "江边走了一整天",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "j:rFHiW": {
+                                              "fill": {
+                                                "type": "image",
+                                                "enabled": true,
+                                                "url": "assets/photos/riverside.jpg",
+                                                "mode": "cover"
+                                              }
+                                            },
+                                            "j:qdcZT": {
+                                              "content": "江边走了一整天"
+                                            },
+                                            "j:X0Rkb": {
+                                              "content": "冷是冷，风景真好。"
+                                            },
+                                            "j:QpszE": {
+                                              "enabled": false
+                                            },
+                                            "j:Z19Jei": {
+                                              "content": "昨天 18:20"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "c3Htwg",
+                                          "type": "ref",
+                                          "ref": "j:PewnG",
+                                          "name": "街角的市集",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "j:rFHiW": {
+                                              "fill": {
+                                                "type": "image",
+                                                "enabled": true,
+                                                "url": "assets/photos/weekend-market.jpg",
+                                                "mode": "cover"
+                                              }
+                                            },
+                                            "j:qdcZT": {
+                                              "content": "街角的市集"
+                                            },
+                                            "j:X0Rkb": {
+                                              "content": "逛了一上午，买了两盆花。"
+                                            },
+                                            "j:QpszE": {
+                                              "enabled": false
+                                            },
+                                            "j:Z19Jei": {
+                                              "content": "12月20日"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vlcdF",
+                              "name": "顶部安全区",
+                              "width": "fill_container",
+                              "height": 62
+                            },
+                            {
+                              "id": "iHVjl",
+                              "type": "ref",
+                              "ref": "j:hGnrp",
+                              "name": "顶部栏",
+                              "width": "fill_container",
+                              "variant": {
+                                "type": "page",
+                                "state": "top"
+                              },
+                              "descendants": {
+                                "j:UrWUG": {
+                                  "content": ""
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "O1eMC",
+                              "name": "占位",
+                              "width": "fill_container",
+                              "height": "fill_container"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "i11NSk",
+                              "name": "底部安全区",
+                              "width": "fill_container",
+                              "height": 34
+                            },
+                            {
+                              "id": "QyuYb",
+                              "type": "ref",
+                              "ref": "j:mGUk6",
+                              "name": "状态栏",
+                              "x": 0,
+                              "y": 0,
+                              "layoutPosition": "absolute"
+                            },
+                            {
+                              "id": "jFUYG",
+                              "type": "ref",
+                              "ref": "j:j7Unsh",
+                              "name": "底部指示条",
+                              "x": 0,
+                              "y": 778,
+                              "layoutPosition": "absolute"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "tP7G2",
+                          "x": 0,
+                          "y": 0,
+                          "name": "变淡的底色",
+                          "opacity": 0.63,
+                          "width": 375,
+                          "height": 812,
+                          "fill": "$j:color-bg-media"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BSDVS",
+                          "x": 37,
+                          "y": 428,
+                          "name": "图片",
+                          "width": 340,
+                          "height": 255,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "assets/photos/weekend-market.jpg",
+                            "mode": "cover"
+                          },
+                          "layout": "none",
+                          "clip": true
+                        },
+                        {
+                          "id": "ofW1C",
+                          "type": "ref",
+                          "ref": "j:mGUk6",
+                          "name": "状态栏",
+                          "theme": {
+                            "j:mode": "dark"
+                          },
+                          "x": 0,
+                          "y": 0,
+                          "layoutPosition": "absolute"
+                        },
+                        {
+                          "id": "osLYe",
+                          "type": "ref",
+                          "ref": "j:j7Unsh",
+                          "name": "底部指示条",
+                          "theme": {
+                            "j:mode": "dark"
+                          },
+                          "x": 0,
+                          "y": 778,
+                          "layoutPosition": "absolute"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "KWT9B",
+                      "name": "状态说明",
+                      "width": "fill_container",
+                      "fill": "$j:color-text-secondary",
+                      "fontFamily": "$j:font-family-sans",
+                      "fontSize": "$j:font-size-md",
+                      "fontWeight": "normal",
+                      "lineHeight": "$j:line-height-normal",
+                      "content": "图跟着手指走，底色变淡，露出原来的页面。拖过屏幕高的 15% 或往下一甩，松手就缩回小图，不到就弹回。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -32699,7 +33150,7 @@
         {
           "type": "frame",
           "id": "bIo7X",
-          "x": 1928,
+          "x": 2335,
           "y": 247,
           "name": "布局_扫码",
           "theme": {
@@ -33926,7 +34377,7 @@
           "theme": {
             "j:mode": "light"
           },
-          "width": 3883,
+          "width": 4290,
           "fill": "$j:color-bg-surface",
           "layout": "vertical",
           "gap": "$j:space-4",
@@ -35643,7 +36094,7 @@
                       "fontSize": "$j:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$j:line-height-normal",
-                      "content": "第一次点定位按钮时才问，不在打开应用时问。先说清用途，点“继续”后弹出系统授权框；拒绝后变成下一屏。",
+                      "content": "第一次点定位按钮时才问，不在打开应用时问。先说清用途，点“继续”后弹出系统授权框；拒绝后变成下一屏。Android 直接弹授权框，同时在上面显示权限提示条。",
                       "textGrowth": "fixed-width"
                     }
                   ]
