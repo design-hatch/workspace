@@ -424,7 +424,7 @@
                                   "id": "kH4jk",
                                   "type": "ref",
                                   "ref": "w:PSGud",
-                                  "name": "行 活动照片",
+                                  "name": "行 场地照片",
                                   "width": "fill_container",
                                   "variant": {
                                     "state": "default"
@@ -434,7 +434,7 @@
                                       "icon": "image"
                                     },
                                     "w:kOFi8": {
-                                      "content": "活动照片"
+                                      "content": "场地照片"
                                     },
                                     "w:z7fMTu/w:jlTYZ": {
                                       "content": "已完成"
@@ -1054,17 +1054,16 @@
                                       "ref": "w:L7KljT",
                                       "name": "添加",
                                       "variant": {
+                                        "size": "lg",
                                         "state": "empty"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:Z7AQ9": {
+                                        "w:d12ON": {
                                           "enabled": false
                                         },
-                                        "w:J6msAz": {
-                                          "height": 40,
+                                        "w:ZOC06": {
                                           "fill": "$w:color-bg-surface",
-                                          "cornerRadius": "$w:radius-lg",
                                           "effect": {
                                             "type": "shadow",
                                             "shadowType": "outer",
@@ -1074,20 +1073,16 @@
                                               "y": "$w:shadow-sm-y"
                                             },
                                             "blur": "$w:shadow-sm-blur"
-                                          },
-                                          "padding": [
-                                            "$w:space-0",
-                                            "$w:space-4"
-                                          ]
+                                          }
                                         },
-                                        "w:MCKH3": {
+                                        "w:mOfTI": {
                                           "enabled": true,
                                           "icon": "plus"
                                         },
-                                        "w:l3JRx": {
+                                        "w:WNym6": {
                                           "content": "添加一件事，按回车确认"
                                         },
-                                        "w:l7m5eh": {
+                                        "w:S26zN": {
                                           "enabled": false
                                         }
                                       }
@@ -1596,7 +1591,7 @@
                                           "id": "uiRUK",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -1606,7 +1601,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -2015,7 +2010,15 @@
                                 "platform": "mac",
                                 "type": "full"
                               },
-                              "height": "fill_container"
+                              "height": "fill_container",
+                              "descendants": {
+                                "w:I6TwfY/w:s5GTSD": {
+                                  "icon": "mail"
+                                },
+                                "w:I6TwfY/w:Tnejy": {
+                                  "content": "邮件"
+                                }
+                              }
                             },
                             {
                               "type": "frame",
@@ -2070,7 +2073,7 @@
                                       "fontSize": "$w:font-size-lg",
                                       "fontWeight": "$w:font-weight-semibold",
                                       "lineHeight": "$w:line-height-normal",
-                                      "content": "收件箱",
+                                      "content": "邮件",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
@@ -2217,7 +2220,7 @@
                                           "content": "一共 48 张，在共享文件夹里"
                                         },
                                         "w:q69pKr": {
-                                          "content": "10:12"
+                                          "content": "昨天"
                                         }
                                       }
                                     },
@@ -2546,7 +2549,7 @@
                                           "fontSize": "$w:font-size-md",
                                           "fontWeight": "normal",
                                           "lineHeight": "$w:line-height-relaxed",
-                                          "content": "二、活动场地改到二楼，周六下午两点进场布置。",
+                                          "content": "二、场地就定在街角小广场，周六上午进场布置，下午两点开始。",
                                           "textGrowth": "fixed-width"
                                         },
                                         {
@@ -2559,7 +2562,7 @@
                                           "fontSize": "$w:font-size-md",
                                           "fontWeight": "normal",
                                           "lineHeight": "$w:line-height-relaxed",
-                                          "content": "三、报名截止到下周一，超过 100 人就分两场。",
+                                          "content": "三、报名截止到周四中午，超过 100 人就分两场。",
                                           "textGrowth": "fixed-width"
                                         },
                                         {
@@ -2623,7 +2626,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "边选边看的内容用三栏，例如邮件、笔记。列表栏宽 260 到 360，选中一条，右边立刻换成它的内容，用方向键也能切换。",
+                      "content": "边选边看的内容用三栏，例如邮件、笔记。列表栏宽 260 到 360，选中一条，右边立刻换成它的内容，用方向键也能切换。窗口窄于 920 时侧边栏收成图标栏，窄于 790 时列表和详情一次看一个。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -2885,7 +2888,7 @@
                                       "content": "项目计划"
                                     },
                                     "w:F6LL8Z": {
-                                      "content": "9"
+                                      "content": "20"
                                     },
                                     "w:VUJ92": {
                                       "variant": {
@@ -2939,7 +2942,7 @@
                                       "width": "fill_container",
                                       "height": "fill_container",
                                       "layout": "vertical",
-                                      "gap": "$w:space-3",
+                                      "gap": "$w:space-4",
                                       "padding": "$w:space-4",
                                       "clip": true,
                                       "children": [
@@ -2947,7 +2950,8 @@
                                           "type": "frame",
                                           "id": "RTxQz",
                                           "name": "第 1 行",
-                                          "gap": "$w:space-3",
+                                          "width": "fill_container",
+                                          "gap": "$w:space-4",
                                           "children": [
                                             {
                                               "id": "Wu7ym",
@@ -2958,7 +2962,7 @@
                                                 "type": "folder",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:x0Iy1": {
                                                   "content": "活动照片"
@@ -2977,7 +2981,7 @@
                                                 "type": "folder",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:x0Iy1": {
                                                   "content": "设计稿"
@@ -2988,6 +2992,34 @@
                                               }
                                             },
                                             {
+                                              "id": "n5IwQ",
+                                              "type": "ref",
+                                              "ref": "w:F5pJt",
+                                              "name": "文件 会议记录",
+                                              "variant": {
+                                                "type": "folder",
+                                                "state": "default"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "w:x0Iy1": {
+                                                  "content": "会议记录"
+                                                },
+                                                "w:iVBxr": {
+                                                  "content": "8 项"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "aJhz7",
+                                          "name": "第 2 行",
+                                          "width": "fill_container",
+                                          "gap": "$w:space-4",
+                                          "children": [
+                                            {
                                               "id": "InVS2",
                                               "type": "ref",
                                               "ref": "w:F5pJt",
@@ -2996,7 +3028,7 @@
                                                 "type": "image",
                                                 "state": "selected"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:U8rptP": {
                                                   "fill": {
@@ -3013,15 +3045,7 @@
                                                   "content": "8.6 MB"
                                                 }
                                               }
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "aJhz7",
-                                          "name": "第 2 行",
-                                          "gap": "$w:space-3",
-                                          "children": [
+                                            },
                                             {
                                               "id": "bKFRF",
                                               "type": "ref",
@@ -3031,7 +3055,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -3050,6 +3074,42 @@
                                               }
                                             },
                                             {
+                                              "id": "jO4aQ",
+                                              "type": "ref",
+                                              "ref": "w:F5pJt",
+                                              "name": "文件 海报.png",
+                                              "variant": {
+                                                "type": "image",
+                                                "state": "default"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "w:POAhK": {
+                                                  "fill": {
+                                                    "type": "image",
+                                                    "enabled": true,
+                                                    "url": "assets/illustrations/market-stalls.png",
+                                                    "mode": "cover"
+                                                  }
+                                                },
+                                                "w:E41kTN": {
+                                                  "content": "海报.png"
+                                                },
+                                                "w:F0Vzs": {
+                                                  "content": "12 MB"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "FxOdb",
+                                          "name": "第 3 行",
+                                          "width": "fill_container",
+                                          "gap": "$w:space-4",
+                                          "children": [
+                                            {
                                               "id": "J0zBg",
                                               "type": "ref",
                                               "ref": "w:F5pJt",
@@ -3058,7 +3118,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "会议记录.md"
@@ -3077,48 +3137,13 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "采访提纲.md"
                                                 },
                                                 "w:XTqLK": {
                                                   "content": "36 KB"
-                                                }
-                                              }
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "frame",
-                                          "id": "FxOdb",
-                                          "name": "第 3 行",
-                                          "gap": "$w:space-3",
-                                          "children": [
-                                            {
-                                              "id": "jO4aQ",
-                                              "type": "ref",
-                                              "ref": "w:F5pJt",
-                                              "name": "文件 海报.png",
-                                              "variant": {
-                                                "type": "image",
-                                                "state": "default"
-                                              },
-                                              "width": 160,
-                                              "descendants": {
-                                                "w:POAhK": {
-                                                  "fill": {
-                                                    "type": "image",
-                                                    "enabled": true,
-                                                    "url": "assets/illustrations/market-stalls.png",
-                                                    "mode": "cover"
-                                                  }
-                                                },
-                                                "w:E41kTN": {
-                                                  "content": "海报.png"
-                                                },
-                                                "w:F0Vzs": {
-                                                  "content": "12 MB"
                                                 }
                                               }
                                             },
@@ -3131,7 +3156,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "报名表.csv"
@@ -3140,9 +3165,18 @@
                                                   "content": "210 KB"
                                                 }
                                               }
-                                            },
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "RyjMj",
+                                          "name": "第 4 行",
+                                          "width": "fill_container",
+                                          "gap": "$w:space-4",
+                                          "children": [
                                             {
-                                              "id": "T8Grvw",
+                                              "id": "DvS5X",
                                               "type": "ref",
                                               "ref": "w:F5pJt",
                                               "name": "文件 使用说明.md",
@@ -3150,13 +3184,51 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 160,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "使用说明.md"
                                                 },
                                                 "w:XTqLK": {
                                                   "content": "96 KB"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "id": "fpfSg",
+                                              "type": "ref",
+                                              "ref": "w:F5pJt",
+                                              "name": "文件 常见问题.md",
+                                              "variant": {
+                                                "type": "file",
+                                                "state": "default"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "w:NhZ3A": {
+                                                  "content": "常见问题.md"
+                                                },
+                                                "w:XTqLK": {
+                                                  "content": "64 KB"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "id": "Wik9W",
+                                              "type": "ref",
+                                              "ref": "w:F5pJt",
+                                              "name": "文件 季度汇报.pptx",
+                                              "variant": {
+                                                "type": "file",
+                                                "state": "default"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "w:NhZ3A": {
+                                                  "content": "季度汇报.pptx"
+                                                },
+                                                "w:XTqLK": {
+                                                  "content": "5.2 MB"
                                                 }
                                               }
                                             }
@@ -3175,7 +3247,7 @@
                                       "width": "fill_container",
                                       "descendants": {
                                         "w:O82UGX/w:Fw0Rg": {
-                                          "content": "9 项"
+                                          "content": "20 项"
                                         },
                                         "w:YqrXK": {
                                           "enabled": true
@@ -3242,7 +3314,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "选中对象后要看属性或改参数时，在右侧加检查器。点工具组最后一个按钮收起或展开；窗口窄于 1000 时自动收起。",
+                      "content": "选中对象后要看属性或改参数时，在右侧加检查器。点工具组最后一个按钮收起或展开。窗口窄于 1024 时先把两边压到最窄（200 和 240），窄于 968 再自动收起检查器。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -3648,7 +3720,7 @@
                                           "id": "tngVR",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -3658,7 +3730,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -3875,7 +3947,7 @@
           "type": "frame",
           "id": "JuU0h",
           "x": 0,
-          "y": 2186,
+          "y": 2207,
           "name": "布局_窗口缩放",
           "theme": {
             "w:mode": "light"
@@ -3907,7 +3979,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "窗口可以随意拉大拉小，内容要跟着重排，不能只是裁掉。变窄时依次让出空间：先收检查器，再把侧边栏收成图标栏，最后隐藏次要的列和按钮；变宽时按相反顺序恢复。"
+              "content": "窗口可以随意拉大拉小，内容要跟着重排，不能只是裁掉。变窄时依次让出空间：先收检查器（窄于 968），再把侧边栏收成图标栏（窄于 900，三栏窄于 920），最后隐藏次要的列和按钮；变宽时按相反顺序恢复。"
             },
             {
               "type": "frame",
@@ -4106,15 +4178,6 @@
                                     },
                                     "w:F6LL8Z": {
                                       "content": "128"
-                                    },
-                                    "w:qEQm6/w:Gu7JQ": {
-                                      "icon": "ellipsis"
-                                    },
-                                    "w:VUJ92": {
-                                      "enabled": false
-                                    },
-                                    "w:nsxwf": {
-                                      "enabled": false
                                     }
                                   }
                                 },
@@ -4252,7 +4315,7 @@
                                           "id": "Oh61b",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -4262,7 +4325,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -4328,7 +4391,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "不允许再缩小。侧边栏收成图标栏，表格只留名称、状态和时间，放不下的按钮收进“更多”。",
+                      "content": "不允许再缩小。侧边栏收成图标栏，表格只留名称、状态和时间。标题行放得下就不收按钮，放不下的才收进“更多”。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -4608,7 +4671,7 @@
                                           "id": "ND2LM",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -4618,7 +4681,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -5131,13 +5194,14 @@
                                       "height": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$w:space-4",
-                                      "padding": "$w:space-5",
+                                      "padding": "$w:space-4",
                                       "clip": true,
                                       "children": [
                                         {
                                           "type": "frame",
                                           "id": "ABXYb",
                                           "name": "第 1 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
                                             {
@@ -5149,7 +5213,7 @@
                                                 "type": "folder",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:x0Iy1": {
                                                   "content": "活动照片"
@@ -5168,7 +5232,7 @@
                                                 "type": "folder",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:x0Iy1": {
                                                   "content": "设计稿"
@@ -5187,13 +5251,13 @@
                                                 "type": "folder",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:x0Iy1": {
                                                   "content": "会议记录"
                                                 },
                                                 "w:iVBxr": {
-                                                  "content": "9 项"
+                                                  "content": "8 项"
                                                 }
                                               }
                                             },
@@ -5206,7 +5270,7 @@
                                                 "type": "image",
                                                 "state": "selected"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:U8rptP": {
                                                   "fill": {
@@ -5233,7 +5297,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -5257,6 +5321,7 @@
                                           "type": "frame",
                                           "id": "vus64",
                                           "name": "第 2 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
                                             {
@@ -5268,7 +5333,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -5295,7 +5360,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "会议记录.md"
@@ -5314,7 +5379,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "采访提纲.md"
@@ -5333,7 +5398,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "报名表.csv"
@@ -5352,7 +5417,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "使用说明.md"
@@ -5368,6 +5433,7 @@
                                           "type": "frame",
                                           "id": "RA1al",
                                           "name": "第 3 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
                                             {
@@ -5379,7 +5445,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "常见问题.md"
@@ -5398,7 +5464,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "季度汇报.pptx"
@@ -5417,7 +5483,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -5444,7 +5510,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "签到表.csv"
@@ -5463,13 +5529,13 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "预算表.csv"
                                                 },
                                                 "w:XTqLK": {
-                                                  "content": "42 KB"
+                                                  "content": "1.1 MB"
                                                 }
                                               }
                                             }
@@ -5479,6 +5545,7 @@
                                           "type": "frame",
                                           "id": "XgB1t",
                                           "name": "第 4 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
                                             {
@@ -5490,7 +5557,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "旧版说明.md"
@@ -5509,7 +5576,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "发布清单.md"
@@ -5528,7 +5595,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -5555,7 +5622,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -5582,7 +5649,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 152,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "物料清单.csv"
@@ -5687,7 +5754,7 @@
           "type": "frame",
           "id": "m2bUPV",
           "x": 0,
-          "y": 3508,
+          "y": 3529,
           "name": "布局_系统差异",
           "theme": {
             "w:mode": "light"
@@ -5908,7 +5975,7 @@
                                               "id": "XsYK1",
                                               "type": "ref",
                                               "ref": "w:PSGud",
-                                              "name": "行 活动照片",
+                                              "name": "行 场地照片",
                                               "variant": {
                                                 "state": "default"
                                               },
@@ -5918,7 +5985,7 @@
                                                   "icon": "image"
                                                 },
                                                 "w:kOFi8": {
-                                                  "content": "活动照片"
+                                                  "content": "场地照片"
                                                 },
                                                 "w:z7fMTu/w:jlTYZ": {
                                                   "content": "已完成"
@@ -6315,7 +6382,7 @@
                                                   "id": "AukuC",
                                                   "type": "ref",
                                                   "ref": "w:PSGud",
-                                                  "name": "行 活动照片",
+                                                  "name": "行 场地照片",
                                                   "variant": {
                                                     "state": "default"
                                                   },
@@ -6325,7 +6392,7 @@
                                                       "icon": "image"
                                                     },
                                                     "w:kOFi8": {
-                                                      "content": "活动照片"
+                                                      "content": "场地照片"
                                                     },
                                                     "w:z7fMTu/w:jlTYZ": {
                                                       "content": "已完成"
@@ -6490,7 +6557,7 @@
                                   "content": "显示检查器"
                                 },
                                 "w:T9JaR": {
-                                  "content": "Ctrl+I"
+                                  "content": "Ctrl+Alt+I"
                                 }
                               }
                             },
@@ -7115,7 +7182,8 @@
                                   "ref": "w:ljA7k",
                                   "name": "对话框 macOS",
                                   "variant": {
-                                    "type": "save"
+                                    "type": "save",
+                                    "platform": "mac"
                                   },
                                   "effect": {
                                     "type": "shadow",
@@ -7143,7 +7211,8 @@
                                   "ref": "w:ljA7k",
                                   "name": "对话框 Windows",
                                   "variant": {
-                                    "type": "save"
+                                    "type": "save",
+                                    "platform": "windows"
                                   },
                                   "effect": {
                                     "type": "shadow",
@@ -7154,37 +7223,6 @@
                                       "y": "$w:shadow-md-y"
                                     },
                                     "blur": "$w:shadow-md-blur"
-                                  },
-                                  "descendants": {
-                                    "w:OPVxp": {
-                                      "justifyContent": "end"
-                                    },
-                                    "w:ggjAE": {
-                                      "variant": {
-                                        "type": "primary",
-                                        "size": "md",
-                                        "state": "default"
-                                      }
-                                    },
-                                    "w:ggjAE/w:LzHRt": {
-                                      "content": "保存"
-                                    },
-                                    "w:m8DB5": {
-                                      "enabled": false
-                                    },
-                                    "w:VHDGq/w:ZTZ85": {
-                                      "content": "不保存"
-                                    },
-                                    "w:RrZEo": {
-                                      "variant": {
-                                        "type": "secondary",
-                                        "size": "md",
-                                        "state": "default"
-                                      }
-                                    },
-                                    "w:RrZEo/w:ZTZ85": {
-                                      "content": "取消"
-                                    }
                                   }
                                 }
                               ]
@@ -7946,25 +7984,27 @@
                                       "id": "xiHjH",
                                       "type": "ref",
                                       "ref": "w:Z6G6N",
-                                      "name": "列表项 旧版说明",
+                                      "name": "列表项 场地合同",
                                       "variant": {
                                         "leading": "icon",
                                         "lines": "two",
-                                        "state": "disabled"
+                                        "state": "default"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:Jvb7I": {
-                                          "icon": "file-x"
+                                        "w:PmdbP": {
+                                          "icon": "file-x",
+                                          "fill": "$w:color-text-disabled"
                                         },
-                                        "w:PxgIx": {
-                                          "content": "旧版说明"
-                                        },
-                                        "w:ckswV": {
-                                          "content": "已移到别的位置",
+                                        "w:swSUd": {
+                                          "content": "场地合同",
                                           "fill": "$w:color-text-tertiary"
                                         },
-                                        "w:BvnoY": {
+                                        "w:OTSid": {
+                                          "content": "找不到了，双击重新选位置",
+                                          "fill": "$w:color-text-tertiary"
+                                        },
+                                        "w:JMROp": {
                                           "content": "12-01"
                                         }
                                       }
@@ -7987,7 +8027,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "左边开始新的，右边接着上次的。找不到的文件置灰并说明原因，双击可以重新定位。",
+                      "content": "左边开始新的，右边接着上次的。找不到的文件文字变浅并说明原因，双击可以重新选位置。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -8456,6 +8496,9 @@
                                                   "type": "frame",
                                                   "id": "dUW6r",
                                                   "name": "预览",
+                                                  "theme": {
+                                                    "w:mode": "light"
+                                                  },
                                                   "width": "fill_container",
                                                   "height": 88,
                                                   "stroke": "$w:color-border-default",
@@ -8517,12 +8560,15 @@
                                                   "type": "frame",
                                                   "id": "K9k8uQ",
                                                   "name": "预览",
+                                                  "theme": {
+                                                    "w:mode": "dark"
+                                                  },
                                                   "width": "fill_container",
                                                   "height": 88,
                                                   "stroke": "$w:color-border-default",
                                                   "strokeWidth": 1,
                                                   "strokeAlignment": "inner",
-                                                  "fill": "$w:color-bg-media",
+                                                  "fill": "$w:color-bg-page",
                                                   "cornerRadius": "$w:radius-lg",
                                                   "padding": [
                                                     "$w:space-4",
@@ -8538,7 +8584,7 @@
                                                       "name": "小窗口",
                                                       "width": "fill_container",
                                                       "height": "fill_container",
-                                                      "fill": "$w:color-bg-inverse",
+                                                      "fill": "$w:color-bg-surface",
                                                       "cornerRadius": [
                                                         "$w:radius-md",
                                                         0,
@@ -8806,10 +8852,11 @@
                                   "layout": "vertical",
                                   "gap": "$w:space-5",
                                   "padding": [
-                                    "$w:space-8",
+                                    "$w:space-12",
+                                    "$w:space-10",
+                                    "$w:space-6",
                                     "$w:space-10"
                                   ],
-                                  "justifyContent": "center",
                                   "children": [
                                     {
                                       "type": "frame",
@@ -9058,7 +9105,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "打开时光标已经在邮箱框里，回车跳到密码，再回车登录。没填完时登录按钮不能点。",
+                      "content": "打开时光标已经在邮箱框里，回车跳到密码，再回车登录。没填完时登录按钮不能点。内容从上往下排，多出错误说明时标题和输入框的位置不动。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -9140,10 +9187,11 @@
                                   "layout": "vertical",
                                   "gap": "$w:space-5",
                                   "padding": [
-                                    "$w:space-8",
+                                    "$w:space-12",
+                                    "$w:space-10",
+                                    "$w:space-6",
                                     "$w:space-10"
                                   ],
-                                  "justifyContent": "center",
                                   "children": [
                                     {
                                       "type": "frame",
@@ -9762,7 +9810,7 @@
                                               "id": "NJzYl",
                                               "type": "ref",
                                               "ref": "w:PSGud",
-                                              "name": "行 活动照片",
+                                              "name": "行 场地照片",
                                               "variant": {
                                                 "state": "default"
                                               },
@@ -9772,7 +9820,7 @@
                                                   "icon": "image"
                                                 },
                                                 "w:kOFi8": {
-                                                  "content": "活动照片"
+                                                  "content": "场地照片"
                                                 },
                                                 "w:z7fMTu/w:jlTYZ": {
                                                   "content": "已完成"
@@ -10456,7 +10504,7 @@
                                           "id": "dzIOW",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -10466,7 +10514,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -10670,7 +10718,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "选中后，标题行原地换成批量操作，表格位置不动。按 Esc 或点叉取消选择。",
+                      "content": "选中 2 项起，标题行原地换成批量操作，表格位置不动；只选 1 项时不换，操作在右键菜单和行尾的“更多”里。按 Esc 或点叉取消选择。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -10867,7 +10915,7 @@
                                           "id": "yD29f",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -10877,7 +10925,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -11788,7 +11836,7 @@
                                               "fontSize": "$w:font-size-sm",
                                               "fontWeight": "normal",
                                               "lineHeight": "$w:line-height-normal",
-                                              "content": "今天 14:30",
+                                              "content": "今天 09:12",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -12091,17 +12139,325 @@
                               },
                               "height": "fill_container",
                               "descendants": {
-                                "w:JhM0C": {
-                                  "variant": {
-                                    "type": "open",
-                                    "state": "selected"
-                                  }
-                                },
-                                "w:LZQq7": {
-                                  "variant": {
-                                    "type": "leaf",
-                                    "state": "default"
-                                  }
+                                "w:pGqNG": {
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "paUWa",
+                                      "name": "分组 文件",
+                                      "width": "fill_container",
+                                      "height": 28,
+                                      "padding": [
+                                        "$w:space-0",
+                                        "$w:space-1",
+                                        "$w:space-0",
+                                        "$w:space-3"
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "E1LCd",
+                                          "name": "组标题",
+                                          "width": "fill_container",
+                                          "fill": "$w:color-text-tertiary",
+                                          "fontFamily": "$w:font-family-sans",
+                                          "fontSize": "$w:font-size-xs",
+                                          "fontWeight": "$w:font-weight-medium",
+                                          "lineHeight": "$w:line-height-normal",
+                                          "content": "文件",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "id": "XRM2g",
+                                          "type": "ref",
+                                          "ref": "w:tJEDQ",
+                                          "name": "新增",
+                                          "variant": {
+                                            "type": "ghost",
+                                            "size": "sm",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "w:J4myIp": {
+                                              "icon": "plus"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "nhoDV",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 项目资料",
+                                      "variant": {
+                                        "type": "open",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:E9zxn": {
+                                          "width": 0.01
+                                        },
+                                        "w:QBxOF": {
+                                          "content": "项目资料"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "TTPVE",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 会议记录",
+                                      "variant": {
+                                        "type": "open",
+                                        "state": "selected"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:H4Rjc8": {
+                                          "width": 16
+                                        },
+                                        "w:d3sdVj": {
+                                          "content": "会议记录"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "NuCUM",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 附件",
+                                      "variant": {
+                                        "type": "closed",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:xSdCX": {
+                                          "width": 32
+                                        },
+                                        "w:BNznL": {
+                                          "content": "附件"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ap2lc",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 第一次会议.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "第一次会议.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "C63A8",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 第二次会议.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "第二次会议.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "VlBC7",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 录音.m4a",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "music"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "录音.m4a"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "WyL0r",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 白板照片.png",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "image"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "白板照片.png"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "c4p9o7",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 议程.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "议程.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "sBfbS",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 合影.png",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "image"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "合影.png"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "jO8I1",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 演示.pptx",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "presentation"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "演示.pptx"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "PnhT5",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 设计稿",
+                                      "variant": {
+                                        "type": "closed",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:xSdCX": {
+                                          "width": 16
+                                        },
+                                        "w:BNznL": {
+                                          "content": "设计稿"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "DNmVK",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 说明.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 16
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "说明.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "xWmFl",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 归档",
+                                      "variant": {
+                                        "type": "closed",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:xSdCX": {
+                                          "width": 0.01
+                                        },
+                                        "w:BNznL": {
+                                          "content": "归档"
+                                        }
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             },
@@ -12203,8 +12559,28 @@
                                           "type": "frame",
                                           "id": "O3P2ln",
                                           "name": "第 1 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
+                                            {
+                                              "id": "W6r4jG",
+                                              "type": "ref",
+                                              "ref": "w:F5pJt",
+                                              "name": "文件 附件",
+                                              "variant": {
+                                                "type": "folder",
+                                                "state": "default"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "w:x0Iy1": {
+                                                  "content": "附件"
+                                                },
+                                                "w:iVBxr": {
+                                                  "content": "6 项"
+                                                }
+                                              }
+                                            },
                                             {
                                               "id": "nXnpo",
                                               "type": "ref",
@@ -12214,7 +12590,7 @@
                                                 "type": "file",
                                                 "state": "selected"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:QzeyC": {
                                                   "content": "第一次会议.md"
@@ -12233,7 +12609,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "第二次会议.md"
@@ -12252,7 +12628,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "录音.m4a"
@@ -12271,7 +12647,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -12288,25 +12664,6 @@
                                                   "content": "3.1 MB"
                                                 }
                                               }
-                                            },
-                                            {
-                                              "id": "W6r4jG",
-                                              "type": "ref",
-                                              "ref": "w:F5pJt",
-                                              "name": "文件 附件",
-                                              "variant": {
-                                                "type": "folder",
-                                                "state": "default"
-                                              },
-                                              "width": 144,
-                                              "descendants": {
-                                                "w:x0Iy1": {
-                                                  "content": "附件"
-                                                },
-                                                "w:iVBxr": {
-                                                  "content": "6 项"
-                                                }
-                                              }
                                             }
                                           ]
                                         },
@@ -12314,6 +12671,7 @@
                                           "type": "frame",
                                           "id": "j5YrSI",
                                           "name": "第 2 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
                                             {
@@ -12325,7 +12683,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "议程.md"
@@ -12344,7 +12702,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -12371,15 +12729,29 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "演示.pptx"
                                                 },
                                                 "w:XTqLK": {
-                                                  "content": "5.2 MB"
+                                                  "content": "正在上传"
                                                 }
                                               }
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "mW01B",
+                                              "name": "空位 1",
+                                              "width": "fill_container",
+                                              "height": 1
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "C7aMF",
+                                              "name": "空位 2",
+                                              "width": "fill_container",
+                                              "height": 1
                                             }
                                           ]
                                         }
@@ -12416,7 +12788,41 @@
                                       },
                                       "layoutPosition": "absolute",
                                       "x": 504,
-                                      "y": 337
+                                      "y": 337,
+                                      "descendants": {
+                                        "w:JbJmW/w:Upb0K": {
+                                          "icon": "presentation"
+                                        },
+                                        "w:JbJmW/w:HtQsa": {
+                                          "content": "演示.pptx"
+                                        },
+                                        "w:JbJmW/w:BCTow": {
+                                          "width": 136
+                                        },
+                                        "w:JbJmW/w:R7ipcC": {
+                                          "content": "3.1 / 5.2 MB，剩余 4 秒"
+                                        },
+                                        "w:mvP49": {
+                                          "variant": {
+                                            "state": "done"
+                                          }
+                                        },
+                                        "w:mvP49/w:IaQSn": {
+                                          "icon": "image"
+                                        },
+                                        "w:mvP49/w:L90DZR": {
+                                          "content": "合影.png"
+                                        },
+                                        "w:mvP49/w:j3NRBk": {
+                                          "content": "已完成，6.1 MB"
+                                        },
+                                        "w:W8iaLN/w:L90DZR": {
+                                          "content": "议程.md"
+                                        },
+                                        "w:W8iaLN/w:j3NRBk": {
+                                          "content": "已完成，12 KB"
+                                        }
+                                      }
                                     }
                                   ]
                                 }
@@ -12436,7 +12842,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "左边文件树、右边当前文件夹，两边选中同步。按空格预览，回车改名（Windows 按 F2）；拖到左边的文件夹上可以移动。",
+                      "content": "左边文件树、右边当前文件夹，两边选中同步，文件夹排在文件前面。每格最窄 144，间隔 16，一行放几个按宽度自动算。按空格预览，回车改名（Windows 按 F2）；拖到左边的文件夹上可以移动。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -12486,17 +12892,259 @@
                               },
                               "height": "fill_container",
                               "descendants": {
-                                "w:JhM0C": {
-                                  "variant": {
-                                    "type": "open",
-                                    "state": "selected"
-                                  }
-                                },
-                                "w:LZQq7": {
-                                  "variant": {
-                                    "type": "leaf",
-                                    "state": "default"
-                                  }
+                                "w:pGqNG": {
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "zPSLU",
+                                      "name": "分组 文件",
+                                      "width": "fill_container",
+                                      "height": 28,
+                                      "padding": [
+                                        "$w:space-0",
+                                        "$w:space-1",
+                                        "$w:space-0",
+                                        "$w:space-3"
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "yTdR9",
+                                          "name": "组标题",
+                                          "width": "fill_container",
+                                          "fill": "$w:color-text-tertiary",
+                                          "fontFamily": "$w:font-family-sans",
+                                          "fontSize": "$w:font-size-xs",
+                                          "fontWeight": "$w:font-weight-medium",
+                                          "lineHeight": "$w:line-height-normal",
+                                          "content": "文件",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "id": "tr0GX",
+                                          "type": "ref",
+                                          "ref": "w:tJEDQ",
+                                          "name": "新增",
+                                          "variant": {
+                                            "type": "ghost",
+                                            "size": "sm",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "w:J4myIp": {
+                                              "icon": "plus"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "GN0vX",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 项目资料",
+                                      "variant": {
+                                        "type": "open",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:E9zxn": {
+                                          "width": 0.01
+                                        },
+                                        "w:QBxOF": {
+                                          "content": "项目资料"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "lwuWi",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 会议记录",
+                                      "variant": {
+                                        "type": "open",
+                                        "state": "selected"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:H4Rjc8": {
+                                          "width": 16
+                                        },
+                                        "w:d3sdVj": {
+                                          "content": "会议记录"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "vP50y",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 附件",
+                                      "variant": {
+                                        "type": "closed",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:xSdCX": {
+                                          "width": 32
+                                        },
+                                        "w:BNznL": {
+                                          "content": "附件"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "UOEfJ",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 第一次会议.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "第一次会议.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "BIAI9",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 第二次会议.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "第二次会议.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ykVlc",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 录音.m4a",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "music"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "录音.m4a"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ZvJKU",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 白板照片.png",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 32
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "image"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "白板照片.png"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "OkycO",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 设计稿",
+                                      "variant": {
+                                        "type": "closed",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:xSdCX": {
+                                          "width": 16
+                                        },
+                                        "w:BNznL": {
+                                          "content": "设计稿"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "dCguY",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 说明.md",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 16
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "file-text"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "说明.md"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "tIBa1",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 归档",
+                                      "variant": {
+                                        "type": "closed",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:xSdCX": {
+                                          "width": 0.01
+                                        },
+                                        "w:BNznL": {
+                                          "content": "归档"
+                                        }
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             },
@@ -12598,8 +13246,28 @@
                                           "type": "frame",
                                           "id": "jV88u",
                                           "name": "第 1 行",
+                                          "width": "fill_container",
                                           "gap": "$w:space-4",
                                           "children": [
+                                            {
+                                              "id": "B0wzYI",
+                                              "type": "ref",
+                                              "ref": "w:F5pJt",
+                                              "name": "文件 附件",
+                                              "variant": {
+                                                "type": "folder",
+                                                "state": "default"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "w:x0Iy1": {
+                                                  "content": "附件"
+                                                },
+                                                "w:iVBxr": {
+                                                  "content": "6 项"
+                                                }
+                                              }
+                                            },
                                             {
                                               "id": "s4yewu",
                                               "type": "ref",
@@ -12609,7 +13277,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "第一次会议.md"
@@ -12628,7 +13296,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "第二次会议.md"
@@ -12647,7 +13315,7 @@
                                                 "type": "file",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:NhZ3A": {
                                                   "content": "录音.m4a"
@@ -12666,7 +13334,7 @@
                                                 "type": "image",
                                                 "state": "default"
                                               },
-                                              "width": 144,
+                                              "width": "fill_container",
                                               "descendants": {
                                                 "w:POAhK": {
                                                   "fill": {
@@ -12681,25 +13349,6 @@
                                                 },
                                                 "w:F0Vzs": {
                                                   "content": "3.1 MB"
-                                                }
-                                              }
-                                            },
-                                            {
-                                              "id": "B0wzYI",
-                                              "type": "ref",
-                                              "ref": "w:F5pJt",
-                                              "name": "文件 附件",
-                                              "variant": {
-                                                "type": "folder",
-                                                "state": "default"
-                                              },
-                                              "width": 144,
-                                              "descendants": {
-                                                "w:x0Iy1": {
-                                                  "content": "附件"
-                                                },
-                                                "w:iVBxr": {
-                                                  "content": "6 项"
                                                 }
                                               }
                                             }
@@ -12746,7 +13395,7 @@
                                           "content": "松开，添加到“会议记录”"
                                         },
                                         "w:h75WT2": {
-                                          "content": "3 个文件，共 12 MB"
+                                          "content": "3 个文件"
                                         }
                                       }
                                     }
@@ -12768,7 +13417,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "从系统拖文件进来时，整张内容卡片变成放置区，写清会放到哪里。拖到左边某个文件夹上时，只高亮那个文件夹。",
+                      "content": "从系统拖文件进来时，整张内容卡片变成放置区，写清会放到哪里。松开前只知道有几个文件，大小和名称等放下以后再写。拖到左边某个文件夹上时，只高亮那个文件夹。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -13431,7 +14080,7 @@
           "type": "frame",
           "id": "p7Ppd",
           "x": 0,
-          "y": 2112,
+          "y": 2133,
           "name": "布局_会话",
           "theme": {
             "w:mode": "light"
@@ -13520,7 +14169,12 @@
                                 "platform": "mac",
                                 "type": "rail"
                               },
-                              "height": "fill_container"
+                              "height": "fill_container",
+                              "descendants": {
+                                "w:mrdx9/w:r0Rdl": {
+                                  "icon": "message-circle"
+                                }
+                              }
                             },
                             {
                               "type": "frame",
@@ -13693,7 +14347,7 @@
                                           "content": "王五"
                                         },
                                         "w:E419z": {
-                                          "content": "报名表我来核对"
+                                          "content": "雨棚我去问一下"
                                         },
                                         "w:q69pKr": {
                                           "content": "11:40"
@@ -13878,15 +14532,19 @@
                                       "justifyContent": "center",
                                       "children": [
                                         {
-                                          "type": "text",
                                           "id": "pzPcd",
+                                          "type": "ref",
+                                          "ref": "w:sGi91",
                                           "name": "时间",
-                                          "fill": "$w:color-text-tertiary",
-                                          "fontFamily": "$w:font-family-sans",
-                                          "fontSize": "$w:font-size-xs",
-                                          "fontWeight": "normal",
-                                          "lineHeight": "$w:line-height-normal",
-                                          "content": "今天 14:20"
+                                          "variant": {
+                                            "type": "time",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "w:KgjgR": {
+                                              "content": "今天 14:20"
+                                            }
+                                          }
                                         }
                                       ]
                                     },
@@ -13917,7 +14575,7 @@
                                               "content": "李四"
                                             },
                                             "w:KzzcR": {
-                                              "content": "14:28"
+                                              "content": "14:20"
                                             },
                                             "w:h5aNi1": {
                                               "content": "会议记录整理好了，你看看有没有遗漏。"
@@ -13949,7 +14607,7 @@
                                               "content": "李四"
                                             },
                                             "w:WNnHs": {
-                                              "content": "14:28"
+                                              "content": "14:20"
                                             },
                                             "w:G2orip": {
                                               "content": "会议记录.md"
@@ -13977,7 +14635,7 @@
                                           "content": "收到，我下午看完回复你。"
                                         },
                                         "w:YJLsp": {
-                                          "content": "14:30 已读"
+                                          "content": "14:22 已读"
                                         }
                                       }
                                     },
@@ -14000,7 +14658,7 @@
                                           "content": "王五"
                                         },
                                         "w:KzzcR": {
-                                          "content": "14:41"
+                                          "content": "14:26"
                                         },
                                         "w:h5aNi1": {
                                           "content": "场地下午三点能进去看，谁有空一起去？"
@@ -14023,7 +14681,7 @@
                                           "content": "我可以，两点五十在街角见。"
                                         },
                                         "w:YJLsp": {
-                                          "content": "14:42 已读"
+                                          "content": "14:27 已读"
                                         }
                                       }
                                     },
@@ -14046,7 +14704,7 @@
                                           "content": "李四"
                                         },
                                         "w:oegae": {
-                                          "content": "14:45"
+                                          "content": "14:29"
                                         },
                                         "w:t7wHXX": {
                                           "content": "我也去，顺便量一下通道的宽度。"
@@ -14134,7 +14792,12 @@
                                 "platform": "mac",
                                 "type": "rail"
                               },
-                              "height": "fill_container"
+                              "height": "fill_container",
+                              "descendants": {
+                                "w:mrdx9/w:r0Rdl": {
+                                  "icon": "message-circle"
+                                }
+                              }
                             },
                             {
                               "type": "frame",
@@ -14255,7 +14918,7 @@
                                           "content": "市集筹备组"
                                         },
                                         "w:K8qP2": {
-                                          "content": "我可以，两点五十在街角见。"
+                                          "content": "要不要带卷尺？"
                                         },
                                         "w:wdHBA": {
                                           "content": "刚刚"
@@ -14307,7 +14970,7 @@
                                           "content": "王五"
                                         },
                                         "w:E419z": {
-                                          "content": "报名表我来核对"
+                                          "content": "雨棚我去问一下"
                                         },
                                         "w:q69pKr": {
                                           "content": "11:40"
@@ -14508,15 +15171,19 @@
                                       "justifyContent": "center",
                                       "children": [
                                         {
-                                          "type": "text",
                                           "id": "oraJ4",
+                                          "type": "ref",
+                                          "ref": "w:sGi91",
                                           "name": "时间",
-                                          "fill": "$w:color-text-tertiary",
-                                          "fontFamily": "$w:font-family-sans",
-                                          "fontSize": "$w:font-size-xs",
-                                          "fontWeight": "normal",
-                                          "lineHeight": "$w:line-height-normal",
-                                          "content": "今天 14:20"
+                                          "variant": {
+                                            "type": "time",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "w:KgjgR": {
+                                              "content": "今天 14:20"
+                                            }
+                                          }
                                         }
                                       ]
                                     },
@@ -14539,7 +15206,7 @@
                                           "content": "李四"
                                         },
                                         "w:KzzcR": {
-                                          "content": "14:28"
+                                          "content": "14:20"
                                         },
                                         "w:h5aNi1": {
                                           "content": "会议记录整理好了，你看看有没有遗漏。"
@@ -14562,7 +15229,7 @@
                                           "content": "收到，我下午看完回复你。"
                                         },
                                         "w:YJLsp": {
-                                          "content": "14:30 已读"
+                                          "content": "14:22 已读"
                                         }
                                       }
                                     },
@@ -14585,7 +15252,7 @@
                                           "content": "王五"
                                         },
                                         "w:KzzcR": {
-                                          "content": "14:41"
+                                          "content": "14:26"
                                         },
                                         "w:h5aNi1": {
                                           "content": "场地下午三点能进去看，谁有空一起去？"
@@ -14713,6 +15380,9 @@
                                 },
                                 "w:WlicW/w:qljEy": {
                                   "icon": "bell"
+                                },
+                                "w:WlicW/w:ybdUA": {
+                                  "enabled": true
                                 }
                               }
                             },
@@ -14833,7 +15503,7 @@
                                           "id": "Kr8Yx",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
                                             "state": "default"
                                           },
@@ -14843,7 +15513,7 @@
                                               "icon": "image"
                                             },
                                             "w:kOFi8": {
-                                              "content": "活动照片"
+                                              "content": "场地照片"
                                             },
                                             "w:z7fMTu/w:jlTYZ": {
                                               "content": "已完成"
@@ -15224,6 +15894,9 @@
                                         },
                                         "w:JufKC": {
                                           "content": "14:28"
+                                        },
+                                        "w:NoN7Y": {
+                                          "enabled": true
                                         }
                                       }
                                     },
@@ -15231,7 +15904,7 @@
                                       "id": "aWPfC",
                                       "type": "ref",
                                       "ref": "w:Z6G6N",
-                                      "name": "列表项 王五把报名表交给你",
+                                      "name": "列表项 赵六把报名表交给你",
                                       "variant": {
                                         "leading": "avatar",
                                         "lines": "two",
@@ -15240,16 +15913,19 @@
                                       "width": "fill_container",
                                       "descendants": {
                                         "w:d0LjF/w:MeKuu": {
-                                          "content": "王"
+                                          "content": "赵"
                                         },
                                         "w:wIkGp": {
-                                          "content": "王五把报名表交给你"
+                                          "content": "赵六把报名表交给你"
                                         },
                                         "w:E419z": {
                                           "content": "请在周五前核对"
                                         },
                                         "w:q69pKr": {
                                           "content": "11:40"
+                                        },
+                                        "w:naigT": {
+                                          "enabled": true
                                         }
                                       }
                                     },
@@ -15276,6 +15952,9 @@
                                         },
                                         "w:q69pKr": {
                                           "content": "10:12"
+                                        },
+                                        "w:naigT": {
+                                          "enabled": true
                                         }
                                       }
                                     },
@@ -15360,7 +16039,7 @@
                                       "id": "GwEa3",
                                       "type": "ref",
                                       "ref": "w:Z6G6N",
-                                      "name": "列表项 李四完成了发布清单",
+                                      "name": "列表项 李四更新了发布清单",
                                       "variant": {
                                         "leading": "avatar",
                                         "lines": "two",
@@ -15372,13 +16051,13 @@
                                           "content": "李"
                                         },
                                         "w:wIkGp": {
-                                          "content": "李四完成了发布清单"
+                                          "content": "李四更新了发布清单"
                                         },
                                         "w:E419z": {
                                           "content": "项目计划"
                                         },
                                         "w:q69pKr": {
-                                          "content": "12-20"
+                                          "content": "12-17"
                                         }
                                       }
                                     }
@@ -15607,14 +16286,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 项目计划",
                                       "variant": {
-                                        "state": "default"
+                                        "state": "selected"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:kC8OA": {
+                                        "w:s5GTSD": {
                                           "icon": "heading-1"
                                         },
-                                        "w:YveA0": {
+                                        "w:Tnejy": {
                                           "content": "项目计划"
                                         }
                                       }
@@ -15625,14 +16304,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 时间安排",
                                       "variant": {
-                                        "state": "selected"
+                                        "state": "default"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:s5GTSD": {
+                                        "w:kC8OA": {
                                           "icon": "heading-2"
                                         },
-                                        "w:Tnejy": {
+                                        "w:YveA0": {
                                           "content": "时间安排"
                                         }
                                       }
@@ -15819,6 +16498,19 @@
                                               "textGrowth": "fixed-width"
                                             },
                                             {
+                                              "type": "text",
+                                              "id": "o5Enr",
+                                              "name": "正文",
+                                              "width": "fill_container",
+                                              "fill": "$w:color-text-primary",
+                                              "fontFamily": "$w:font-family-sans",
+                                              "fontSize": "$w:font-size-md",
+                                              "fontWeight": "normal",
+                                              "lineHeight": "$w:line-height-relaxed",
+                                              "content": "想摆摊的朋友在报名表里填写名称和需要的桌子数量。",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
                                               "type": "frame",
                                               "id": "j2wLP",
                                               "name": "条目",
@@ -15846,7 +16538,7 @@
                                                   "fontSize": "$w:font-size-md",
                                                   "fontWeight": "normal",
                                                   "lineHeight": "$w:line-height-relaxed",
-                                                  "content": "12月14日 开放报名，超过 100 人就分两场",
+                                                  "content": "12月12日 开放报名，超过 100 人就分两场",
                                                   "textGrowth": "fixed-width"
                                                 }
                                               ]
@@ -15969,7 +16661,12 @@
                                       "variant": {
                                         "type": "editor"
                                       },
-                                      "width": "fill_container"
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:J76Vhj/w:Fw0Rg": {
+                                          "content": "356 字"
+                                        }
+                                      }
                                     },
                                     {
                                       "id": "zvJaH",
@@ -16104,14 +16801,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 项目计划",
                                       "variant": {
-                                        "state": "default"
+                                        "state": "selected"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:kC8OA": {
+                                        "w:s5GTSD": {
                                           "icon": "heading-1"
                                         },
-                                        "w:YveA0": {
+                                        "w:Tnejy": {
                                           "content": "项目计划"
                                         }
                                       }
@@ -16122,14 +16819,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 时间安排",
                                       "variant": {
-                                        "state": "selected"
+                                        "state": "default"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:s5GTSD": {
+                                        "w:kC8OA": {
                                           "icon": "heading-2"
                                         },
-                                        "w:Tnejy": {
+                                        "w:YveA0": {
                                           "content": "时间安排"
                                         }
                                       }
@@ -16435,7 +17132,7 @@
                                                       "fontSize": "$w:font-size-md",
                                                       "fontWeight": "normal",
                                                       "lineHeight": "$w:line-height-relaxed",
-                                                      "content": "12月14日 开放"
+                                                      "content": "12月12日 开放"
                                                     },
                                                     {
                                                       "type": "frame",
@@ -16590,7 +17287,12 @@
                                       "variant": {
                                         "type": "editor"
                                       },
-                                      "width": "fill_container"
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:J76Vhj/w:Fw0Rg": {
+                                          "content": "356 字"
+                                        }
+                                      }
                                     },
                                     {
                                       "id": "DsYY1",
@@ -16914,14 +17616,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 项目计划",
                                       "variant": {
-                                        "state": "default"
+                                        "state": "selected"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:kC8OA": {
+                                        "w:s5GTSD": {
                                           "icon": "heading-1"
                                         },
-                                        "w:YveA0": {
+                                        "w:Tnejy": {
                                           "content": "项目计划"
                                         }
                                       }
@@ -16932,14 +17634,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 时间安排",
                                       "variant": {
-                                        "state": "selected"
+                                        "state": "default"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:s5GTSD": {
+                                        "w:kC8OA": {
                                           "icon": "heading-2"
                                         },
-                                        "w:Tnejy": {
+                                        "w:YveA0": {
                                           "content": "时间安排"
                                         }
                                       }
@@ -17121,6 +17823,19 @@
                                               "textGrowth": "fixed-width"
                                             },
                                             {
+                                              "type": "text",
+                                              "id": "U0oxE",
+                                              "name": "正文",
+                                              "width": "fill_container",
+                                              "fill": "$w:color-text-primary",
+                                              "fontFamily": "$w:font-family-sans",
+                                              "fontSize": "$w:font-size-md",
+                                              "fontWeight": "normal",
+                                              "lineHeight": "$w:line-height-relaxed",
+                                              "content": "想摆摊的朋友在报名表里填写名称和需要的桌子数量。",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
                                               "type": "frame",
                                               "id": "o4vFcL",
                                               "name": "条目",
@@ -17148,7 +17863,7 @@
                                                   "fontSize": "$w:font-size-md",
                                                   "fontWeight": "normal",
                                                   "lineHeight": "$w:line-height-relaxed",
-                                                  "content": "12月14日 开放报名，超过 100 人就分两场",
+                                                  "content": "12月12日 开放报名，超过 100 人就分两场",
                                                   "textGrowth": "fixed-width"
                                                 }
                                               ]
@@ -17273,11 +17988,19 @@
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:EvYD7/w:PSHwl": {
-                                          "icon": "pencil-line"
+                                        "w:J76Vhj/w:Fw0Rg": {
+                                          "content": "356 字"
                                         },
-                                        "w:EvYD7/w:Fw0Rg": {
-                                          "content": "还没保存"
+                                        "w:EvYD7": {
+                                          "variant": {
+                                            "state": "error"
+                                          }
+                                        },
+                                        "w:EvYD7/w:aPeYb": {
+                                          "icon": "circle-alert"
+                                        },
+                                        "w:EvYD7/w:zKbXe": {
+                                          "content": "保存失败"
                                         }
                                       }
                                     },
@@ -17307,7 +18030,7 @@
                               "width": 1104,
                               "height": 688,
                               "fill": "$w:color-bg-overlay",
-                              "cornerRadius": "$w:radius-3xl"
+                              "cornerRadius": "$w:radius-xl"
                             },
                             {
                               "id": "l7noO",
@@ -17315,11 +18038,23 @@
                               "ref": "w:ljA7k",
                               "name": "对话框",
                               "variant": {
-                                "type": "save"
+                                "type": "save",
+                                "platform": "mac"
                               },
                               "layoutPosition": "absolute",
                               "x": 352,
-                              "y": 252
+                              "y": 260,
+                              "descendants": {
+                                "w:d7vDQm": {
+                                  "content": "“项目计划”没能保存"
+                                },
+                                "w:bHNb6": {
+                                  "content": "磁盘空间不够，先清理一些空间再重试。现在关闭的话，14:26 以后的改动会丢失。"
+                                },
+                                "w:RrZEo/w:LzHRt": {
+                                  "content": "重试"
+                                }
+                              }
                             }
                           ]
                         }
@@ -17335,7 +18070,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "能自动保存的不用问，直接关。只有新建后还没起名、或者保存失败时才弹出；关闭整个窗口时，把没保存的一次列完。",
+                      "content": "能自动保存的不用问，直接关。只有新建后还没起名、或者保存失败时才弹出，写明原因和会丢掉哪一段。关闭整个窗口时，把没保存的一次列完，每个都能单独选保存或不保存。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -17507,6 +18242,28 @@
                                       }
                                     },
                                     {
+                                      "id": "DAa3t",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 副标题",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 16
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "type"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "副标题"
+                                        }
+                                      }
+                                    },
+                                    {
                                       "id": "b04vNj",
                                       "type": "ref",
                                       "ref": "w:AYyDG",
@@ -17525,6 +18282,28 @@
                                         },
                                         "w:r5kDp": {
                                           "content": "日期"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "oqae6",
+                                      "type": "ref",
+                                      "ref": "w:AYyDG",
+                                      "name": "节点 地点",
+                                      "variant": {
+                                        "type": "leaf",
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:NEKQn": {
+                                          "width": 16
+                                        },
+                                        "w:x0wMBO": {
+                                          "icon": "type"
+                                        },
+                                        "w:r5kDp": {
+                                          "content": "地点"
                                         }
                                       }
                                     },
@@ -17699,6 +18478,9 @@
                                       "x": 130,
                                       "y": 64,
                                       "name": "海报",
+                                      "theme": {
+                                        "w:mode": "light"
+                                      },
                                       "width": 300,
                                       "height": 440,
                                       "effect": {
@@ -18126,6 +18908,15 @@
                                 },
                                 "w:vVTqZ/w:bfRuN/w:m7AIkv": {
                                   "content": "36"
+                                },
+                                "w:KakeF/w:s8Wf9M/w:Hvvb6": {
+                                  "fill": "$w:color-text-primary",
+                                  "theme": {
+                                    "w:mode": "light"
+                                  }
+                                },
+                                "w:KakeF/w:s8Wf9M/w:L67VeR": {
+                                  "content": "#1B2833"
                                 }
                               }
                             }
@@ -18250,7 +19041,7 @@
                                       "height": "fill_container",
                                       "layout": "vertical",
                                       "padding": [
-                                        "$w:space-10",
+                                        "$w:space-12",
                                         "$w:space-8",
                                         "$w:space-0",
                                         "$w:space-8"
@@ -18272,7 +19063,7 @@
                                               "name": "标题",
                                               "fill": "$w:color-text-primary",
                                               "fontFamily": "$w:font-family-sans",
-                                              "fontSize": "$w:font-size-3xl",
+                                              "fontSize": "$w:font-size-4xl",
                                               "fontWeight": "$w:font-weight-bold",
                                               "lineHeight": "$w:line-height-tight",
                                               "content": "项目计划"
@@ -18317,6 +19108,19 @@
                                               "textGrowth": "fixed-width"
                                             },
                                             {
+                                              "type": "text",
+                                              "id": "mlSbW",
+                                              "name": "正文",
+                                              "width": "fill_container",
+                                              "fill": "$w:color-text-primary",
+                                              "fontFamily": "$w:font-family-sans",
+                                              "fontSize": "$w:font-size-md",
+                                              "fontWeight": "normal",
+                                              "lineHeight": "$w:line-height-relaxed",
+                                              "content": "想摆摊的朋友在报名表里填写名称和需要的桌子数量。",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
                                               "type": "frame",
                                               "id": "NgYN5",
                                               "name": "条目",
@@ -18344,7 +19148,7 @@
                                                   "fontSize": "$w:font-size-md",
                                                   "fontWeight": "normal",
                                                   "lineHeight": "$w:line-height-relaxed",
-                                                  "content": "12月14日 开放报名，超过 100 人就分两场",
+                                                  "content": "12月12日 开放报名，超过 100 人就分两场",
                                                   "textGrowth": "fixed-width"
                                                 }
                                               ]
@@ -18467,7 +19271,12 @@
                                       "variant": {
                                         "type": "editor"
                                       },
-                                      "width": "fill_container"
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:J76Vhj/w:Fw0Rg": {
+                                          "content": "356 字"
+                                        }
+                                      }
                                     }
                                   ]
                                 }
@@ -18537,7 +19346,7 @@
                                       "layout": "vertical",
                                       "gap": "$w:space-4",
                                       "padding": [
-                                        "$w:space-10",
+                                        "$w:space-12",
                                         "$w:space-8",
                                         "$w:space-0",
                                         "$w:space-8"
@@ -18550,7 +19359,7 @@
                                           "name": "标题",
                                           "fill": "$w:color-text-primary",
                                           "fontFamily": "$w:font-family-sans",
-                                          "fontSize": "$w:font-size-3xl",
+                                          "fontSize": "$w:font-size-4xl",
                                           "fontWeight": "$w:font-weight-bold",
                                           "lineHeight": "$w:line-height-tight",
                                           "content": "会议记录"
@@ -18573,7 +19382,7 @@
                                           "width": "fill_container",
                                           "fill": "$w:color-text-primary",
                                           "fontFamily": "$w:font-family-sans",
-                                          "fontSize": "$w:font-size-lg",
+                                          "fontSize": "$w:font-size-xl",
                                           "fontWeight": "$w:font-weight-semibold",
                                           "lineHeight": "$w:line-height-tight",
                                           "content": "结论",
@@ -18640,7 +19449,7 @@
                                               "fontSize": "$w:font-size-md",
                                               "fontWeight": "normal",
                                               "lineHeight": "$w:line-height-relaxed",
-                                              "content": "场地改到二楼，周六下午两点进场",
+                                              "content": "场地定在街角小广场，周六上午进场",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -18673,7 +19482,7 @@
                                               "fontSize": "$w:font-size-md",
                                               "fontWeight": "normal",
                                               "lineHeight": "$w:line-height-relaxed",
-                                              "content": "报名截止到下周一",
+                                              "content": "报名截止到周四中午",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -18685,7 +19494,7 @@
                                           "width": "fill_container",
                                           "fill": "$w:color-text-primary",
                                           "fontFamily": "$w:font-family-sans",
-                                          "fontSize": "$w:font-size-lg",
+                                          "fontSize": "$w:font-size-xl",
                                           "fontWeight": "$w:font-weight-semibold",
                                           "lineHeight": "$w:line-height-tight",
                                           "content": "还没定的",
@@ -18773,7 +19582,7 @@
                                           "enabled": false
                                         },
                                         "w:J76Vhj/w:Fw0Rg": {
-                                          "content": "286 字"
+                                          "content": "84 字"
                                         },
                                         "w:XQlEl": {
                                           "enabled": false
@@ -18901,14 +19710,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 项目计划",
                                       "variant": {
-                                        "state": "default"
+                                        "state": "selected"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:kC8OA": {
+                                        "w:s5GTSD": {
                                           "icon": "heading-1"
                                         },
-                                        "w:YveA0": {
+                                        "w:Tnejy": {
                                           "content": "项目计划"
                                         }
                                       }
@@ -18919,14 +19728,14 @@
                                       "ref": "w:pdNQU",
                                       "name": "导航 时间安排",
                                       "variant": {
-                                        "state": "selected"
+                                        "state": "default"
                                       },
                                       "width": "fill_container",
                                       "descendants": {
-                                        "w:s5GTSD": {
+                                        "w:kC8OA": {
                                           "icon": "heading-2"
                                         },
-                                        "w:Tnejy": {
+                                        "w:YveA0": {
                                           "content": "时间安排"
                                         }
                                       }
@@ -19113,6 +19922,19 @@
                                               "textGrowth": "fixed-width"
                                             },
                                             {
+                                              "type": "text",
+                                              "id": "uE7Dy",
+                                              "name": "正文",
+                                              "width": "fill_container",
+                                              "fill": "$w:color-text-primary",
+                                              "fontFamily": "$w:font-family-sans",
+                                              "fontSize": "$w:font-size-md",
+                                              "fontWeight": "normal",
+                                              "lineHeight": "$w:line-height-relaxed",
+                                              "content": "想摆摊的朋友在报名表里填写名称和需要的桌子数量。",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
                                               "type": "frame",
                                               "id": "N6l19",
                                               "name": "条目",
@@ -19140,7 +19962,7 @@
                                                   "fontSize": "$w:font-size-md",
                                                   "fontWeight": "normal",
                                                   "lineHeight": "$w:line-height-relaxed",
-                                                  "content": "12月14日 开放报名，超过 100 人就分两场",
+                                                  "content": "12月12日 开放报名，超过 100 人就分两场",
                                                   "textGrowth": "fixed-width"
                                                 }
                                               ]
@@ -19263,7 +20085,12 @@
                                       "variant": {
                                         "type": "editor"
                                       },
-                                      "width": "fill_container"
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:J76Vhj/w:Fw0Rg": {
+                                          "content": "356 字"
+                                        }
+                                      }
                                     },
                                     {
                                       "id": "yG48E",
@@ -20265,7 +21092,10 @@
                                                       "enabled": false
                                                     },
                                                     "w:VhNhs": {
-                                                      "enabled": false
+                                                      "enabled": true
+                                                    },
+                                                    "w:VhNhs/w:ZWVVA": {
+                                                      "content": "⇧"
                                                     },
                                                     "w:CWI2Y/w:ZWVVA": {
                                                       "content": "⌘"
@@ -20319,7 +21149,7 @@
                                                       "enabled": false
                                                     },
                                                     "w:Tcfdb": {
-                                                      "content": "和“快速输入”重复"
+                                                      "content": "已被“快速输入”使用"
                                                     }
                                                   }
                                                 }
@@ -21282,10 +22112,13 @@
                                   "width": "fill_container",
                                   "descendants": {
                                     "w:T1RwyG": {
-                                      "content": "正在同步 3 个文件"
+                                      "content": "正在同步 1 个文件"
                                     },
                                     "w:IruoF": {
                                       "content": "60%"
+                                    },
+                                    "w:VZlra": {
+                                      "width": 197
                                     }
                                   }
                                 }
@@ -21327,7 +22160,7 @@
                                       "content": "演示视频.mp4"
                                     },
                                     "w:TqlB1": {
-                                      "content": "12.4 / 32 MB"
+                                      "content": "19.2 / 32 MB"
                                     }
                                   }
                                 },
@@ -22140,7 +22973,7 @@
                               "width": "fill_container",
                               "descendants": {
                                 "w:VostI": {
-                                  "content": "周六两点去街角看场地，带卷尺"
+                                  "content": "两点五十去街角看场地，带卷尺"
                                 },
                                 "w:T8e2LW": {
                                   "content": "回车保存"
@@ -22748,6 +23581,9 @@
                                         },
                                         "w:IruoF": {
                                           "content": "60%"
+                                        },
+                                        "w:VZlra": {
+                                          "width": 269
                                         }
                                       }
                                     },
@@ -24315,10 +25151,126 @@
                                     "state": "default"
                                   }
                                 },
-                                "w:K8qepd": {
-                                  "variant": {
-                                    "state": "selected"
-                                  }
+                                "w:FLQEG": {
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "hvvM7",
+                                      "name": "分组 项目",
+                                      "width": "fill_container",
+                                      "height": 28,
+                                      "padding": [
+                                        "$w:space-0",
+                                        "$w:space-1",
+                                        "$w:space-0",
+                                        "$w:space-3"
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "sYUcK",
+                                          "name": "组标题",
+                                          "width": "fill_container",
+                                          "fill": "$w:color-text-tertiary",
+                                          "fontFamily": "$w:font-family-sans",
+                                          "fontSize": "$w:font-size-xs",
+                                          "fontWeight": "$w:font-weight-medium",
+                                          "lineHeight": "$w:line-height-normal",
+                                          "content": "项目",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "id": "cGogn",
+                                          "type": "ref",
+                                          "ref": "w:tJEDQ",
+                                          "name": "新增",
+                                          "variant": {
+                                            "type": "ghost",
+                                            "size": "sm",
+                                            "state": "default"
+                                          },
+                                          "descendants": {
+                                            "w:J4myIp": {
+                                              "icon": "plus"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "g596V",
+                                      "type": "ref",
+                                      "ref": "w:pdNQU",
+                                      "name": "导航 项目计划",
+                                      "variant": {
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:kC8OA": {
+                                          "icon": "folder"
+                                        },
+                                        "w:YveA0": {
+                                          "content": "项目计划"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "h8eDtE",
+                                      "type": "ref",
+                                      "ref": "w:pdNQU",
+                                      "name": "导航 设计稿",
+                                      "variant": {
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:kC8OA": {
+                                          "icon": "folder"
+                                        },
+                                        "w:YveA0": {
+                                          "content": "设计稿"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "QcEX1",
+                                      "type": "ref",
+                                      "ref": "w:pdNQU",
+                                      "name": "导航 会议记录",
+                                      "variant": {
+                                        "state": "default"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:kC8OA": {
+                                          "icon": "folder"
+                                        },
+                                        "w:YveA0": {
+                                          "content": "会议记录"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "E3sPw",
+                                      "type": "ref",
+                                      "ref": "w:pdNQU",
+                                      "name": "导航 旧书交换",
+                                      "variant": {
+                                        "state": "selected"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "w:s5GTSD": {
+                                          "icon": "folder"
+                                        },
+                                        "w:Tnejy": {
+                                          "content": "旧书交换"
+                                        }
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             },
@@ -24342,7 +25294,7 @@
                                   "width": "fill_container",
                                   "descendants": {
                                     "w:d6kf6": {
-                                      "content": "项目计划"
+                                      "content": "旧书交换"
                                     },
                                     "w:F6LL8Z": {
                                       "content": "0"
@@ -24500,6 +25452,16 @@
                                     },
                                     "w:F6LL8Z": {
                                       "content": "0"
+                                    },
+                                    "w:ZHXhk": {
+                                      "variant": {
+                                        "type": "ghost",
+                                        "size": "md",
+                                        "state": "selected"
+                                      }
+                                    },
+                                    "w:ZHXhk/w:qljEy": {
+                                      "icon": "list-filter"
                                     }
                                   }
                                 },
@@ -24945,31 +25907,31 @@
                                           "id": "DsjlQ",
                                           "type": "ref",
                                           "ref": "w:PSGud",
-                                          "name": "行 活动照片",
+                                          "name": "行 场地照片",
                                           "variant": {
-                                            "state": "default"
+                                            "state": "disabled"
                                           },
                                           "width": "fill_container",
                                           "descendants": {
-                                            "w:gDqF1": {
+                                            "w:v6iEf": {
                                               "icon": "image"
                                             },
-                                            "w:kOFi8": {
-                                              "content": "活动照片"
+                                            "w:r8DwKR": {
+                                              "content": "场地照片"
                                             },
-                                            "w:z7fMTu/w:jlTYZ": {
+                                            "w:oo3Zw/w:jlTYZ": {
                                               "content": "已完成"
                                             },
-                                            "w:iDqQ7/w:yRfTt": {
+                                            "w:XL78M/w:yRfTt": {
                                               "content": "王"
                                             },
-                                            "w:B1lJt": {
+                                            "w:U2Fos": {
                                               "content": "王五"
                                             },
-                                            "w:Y5UIk": {
+                                            "w:r4vJ5O": {
                                               "content": "12-16 15:30"
                                             },
-                                            "w:nNY4K": {
+                                            "w:Stu13": {
                                               "content": "24 MB"
                                             }
                                           }
@@ -25052,35 +26014,35 @@
                                           "ref": "w:PSGud",
                                           "name": "行 季度汇报",
                                           "variant": {
-                                            "state": "default"
+                                            "state": "disabled"
                                           },
                                           "width": "fill_container",
                                           "descendants": {
-                                            "w:gDqF1": {
+                                            "w:v6iEf": {
                                               "icon": "presentation"
                                             },
-                                            "w:kOFi8": {
+                                            "w:r8DwKR": {
                                               "content": "季度汇报"
                                             },
-                                            "w:z7fMTu": {
+                                            "w:oo3Zw": {
                                               "variant": {
                                                 "style": "subtle",
                                                 "tone": "info"
                                               }
                                             },
-                                            "w:z7fMTu/w:uBn0h": {
+                                            "w:oo3Zw/w:uBn0h": {
                                               "content": "进行中"
                                             },
-                                            "w:iDqQ7/w:yRfTt": {
+                                            "w:XL78M/w:yRfTt": {
                                               "content": "李"
                                             },
-                                            "w:B1lJt": {
+                                            "w:U2Fos": {
                                               "content": "李四"
                                             },
-                                            "w:Y5UIk": {
+                                            "w:r4vJ5O": {
                                               "content": "12-10 11:05"
                                             },
-                                            "w:nNY4K": {
+                                            "w:Stu13": {
                                               "content": "5.2 MB"
                                             }
                                           }
@@ -25132,7 +26094,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "能看的照常看，能改的先存在本机，联网后自动同步。做不了的操作置灰，并在文字提示里说明原因。",
+                      "content": "能看的照常看，能改的先存在本机，联网后自动同步。还没下载到本机的条目和做不了的操作置灰，停上去用文字提示说明原因。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -25447,7 +26409,7 @@
                                               "id": "K9sFQ",
                                               "type": "ref",
                                               "ref": "w:PSGud",
-                                              "name": "行 活动照片",
+                                              "name": "行 场地照片",
                                               "variant": {
                                                 "state": "default"
                                               },
@@ -25457,7 +26419,7 @@
                                                   "icon": "image"
                                                 },
                                                 "w:kOFi8": {
-                                                  "content": "活动照片"
+                                                  "content": "场地照片"
                                                 },
                                                 "w:z7fMTu/w:jlTYZ": {
                                                   "content": "已完成"
@@ -25660,7 +26622,7 @@
                           "width": 1104,
                           "height": 688,
                           "fill": "$w:color-bg-overlay",
-                          "cornerRadius": "$w:radius-3xl"
+                          "cornerRadius": "$w:radius-xl"
                         },
                         {
                           "id": "Q2zpo",
@@ -25668,25 +26630,12 @@
                           "ref": "w:ljA7k",
                           "name": "对话框",
                           "variant": {
-                            "type": "confirm"
+                            "type": "compare",
+                            "platform": "mac"
                           },
-                          "width": 440,
+                          "layoutPosition": "absolute",
                           "x": 332,
-                          "y": 240,
-                          "descendants": {
-                            "w:uh3LF": {
-                              "content": "“项目计划”有两个不同的版本"
-                            },
-                            "w:Bz4JO": {
-                              "content": "另一份由李四在今天 14:26 修改。保留两份时，会多出一个名字带“副本”的文件。"
-                            },
-                            "w:kGtIz/w:ZTZ85": {
-                              "content": "用最新的"
-                            },
-                            "w:WPo5j/w:LzHRt": {
-                              "content": "保留两份"
-                            }
-                          }
+                          "y": 217
                         }
                       ]
                     },

@@ -64220,6 +64220,7 @@
                               "id": "AgE3n",
                               "name": "项目",
                               "width": "fill_container",
+                              "height": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-1",
                               "alignItems": "center",
@@ -64241,13 +64242,6 @@
                                   }
                                 }
                               ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "f6P6x0",
-                              "name": "空白",
-                              "width": "fill_container",
-                              "height": "fill_container"
                             },
                             {
                               "type": "frame",
@@ -65043,6 +65037,7 @@
                               "id": "mA8AV",
                               "name": "项目",
                               "width": "fill_container",
+                              "height": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-1",
                               "alignItems": "center",
@@ -65064,13 +65059,6 @@
                                   }
                                 }
                               ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "xJ8O0",
-                              "name": "空白",
-                              "width": "fill_container",
-                              "height": "fill_container"
                             },
                             {
                               "type": "frame",
@@ -69063,7 +69051,7 @@
           "type": "frame",
           "id": "V7LlDL",
           "x": 1800,
-          "y": 4624,
+          "y": 4680,
           "name": "头像",
           "theme": {
             "mode": "light"
@@ -69903,7 +69891,7 @@
           "type": "frame",
           "id": "XqXeJ",
           "x": 2700,
-          "y": 4624,
+          "y": 4680,
           "name": "标签",
           "theme": {
             "mode": "light"
@@ -70778,7 +70766,7 @@
           "type": "frame",
           "id": "jkQTx",
           "x": 2700,
-          "y": 5101,
+          "y": 5157,
           "name": "徽标",
           "theme": {
             "mode": "light"
@@ -71118,7 +71106,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "直接排在白卡里，每一行不再单独做成卡片，靠悬停和选中的底色区分。选中的标题是中等粗细，窗口失去焦点时底色变成灰色、粗细不变。操作按钮平时隐藏，悬停或键盘停到时出现，换掉右边的文字；没有操作的行不换。名称太长时只占一行，截掉中间、留着后缀，停上去用文字提示写全名。文件找不到时只变浅、写明原因，还能选中和双击，和不能用是两回事。",
+              "content": "直接排在白卡里，每一行不再单独做成卡片，靠悬停和选中的底色区分。选中的标题是中等粗细，窗口失去焦点时底色变成灰色、粗细不变。操作按钮平时隐藏，悬停或键盘停到时出现，换掉右边的文字；没有操作的行不换。名称太长时只占一行，截掉中间、留着后缀，停上去用文字提示写全名。文件找不到时只变浅、写明原因，还能选中和双击，和不能用是两回事。没读的在最右边加一个红点，看过就去掉。",
               "textGrowth": "fixed-width"
             },
             {
@@ -71228,6 +71216,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "x7mvpz",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71323,6 +71321,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "jRysm",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71399,6 +71407,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "dqhU5",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71475,6 +71493,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "NnjgT",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71572,6 +71600,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "FLteO",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71647,6 +71685,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "PjzIm",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71743,6 +71791,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "NIDdt",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71851,6 +71909,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "k11Ue",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -71940,6 +72008,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "YpqN7",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72029,6 +72107,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "vpoPQ",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72139,6 +72227,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "kjDBs",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72227,6 +72325,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "P9O6NP",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72320,6 +72428,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "TJw3g",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72425,6 +72543,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "zfgW1",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72511,6 +72639,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "B9ood",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72597,6 +72735,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "m6zttA",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72704,6 +72852,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "Q2wMs",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72789,6 +72947,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "ANEd3",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -72895,6 +73063,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "lehqF",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73013,6 +73191,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "UvsMO",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73112,6 +73300,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "R5myTJ",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73211,6 +73409,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "v7Y4cJ",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73331,6 +73539,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "BIwB6",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73429,6 +73647,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "m2pg0",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73522,6 +73750,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "EpIRc",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73627,6 +73865,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "PhLMT",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73714,6 +73962,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "ik2dY",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73800,6 +74058,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "lvjLZ",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73907,6 +74175,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "IZLnQ",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -73993,6 +74271,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "lCqDv",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74099,6 +74387,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "naigT",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74217,6 +74515,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "NoN7Y",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74317,6 +74625,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "N8gsDt",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74416,6 +74734,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "bL18T",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74536,6 +74864,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "z4oKk",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74635,6 +74973,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "dP02O",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74745,6 +75093,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "afMc0",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74867,6 +75225,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "ayNrQ",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -74970,6 +75338,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "dAT69",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75073,6 +75451,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "rkb0Q",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75197,6 +75585,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "e303Bz",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75300,6 +75698,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "naWPR",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75423,6 +75831,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "RBavz",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75558,6 +75976,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "aTTAo",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75674,6 +76102,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "zwMqF",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75790,6 +76228,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "l28SHq",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -75927,6 +76375,16 @@
                                   "icon": "ellipsis"
                                 }
                               }
+                            },
+                            {
+                              "id": "mVQRw",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -76043,6 +76501,16 @@
                               "fontWeight": "normal",
                               "lineHeight": "$line-height-normal",
                               "content": "昨天"
+                            },
+                            {
+                              "id": "LroZE",
+                              "type": "ref",
+                              "ref": "x87RG",
+                              "name": "红点",
+                              "variant": {
+                                "type": "dot"
+                              },
+                              "enabled": false
                             }
                           ]
                         }
@@ -76195,6 +76663,56 @@
                         },
                         "TqlB1": {
                           "content": "昨天"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "c4bkn",
+                  "name": "格 没读的，最右边加红点",
+                  "width": 320,
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TyRIL",
+                      "name": "状态名",
+                      "fill": "$color-text-secondary",
+                      "fontFamily": "$font-family-sans",
+                      "fontSize": "$font-size-xs",
+                      "fontWeight": "normal",
+                      "lineHeight": "$line-height-normal",
+                      "content": "没读的，最右边加红点"
+                    },
+                    {
+                      "id": "bEs2u",
+                      "type": "ref",
+                      "ref": "Z6G6N",
+                      "name": "通知 没读",
+                      "variant": {
+                        "leading": "avatar",
+                        "lines": "two",
+                        "state": "default"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "d0LjF/MeKuu": {
+                          "content": "赵"
+                        },
+                        "wIkGp": {
+                          "content": "赵六提到了你"
+                        },
+                        "E419z": {
+                          "content": "雨天用旁边的室内可以吗？"
+                        },
+                        "q69pKr": {
+                          "content": "10:12"
+                        },
+                        "naigT": {
+                          "enabled": true
                         }
                       }
                     }
@@ -80463,7 +80981,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "点表头排序，再点一下换方向，只有升和降两种。停在列边上时出现短线，拖动时变成通到底的品牌色线，松手前内容就跟着变宽；最窄 64，名称列 160，双击列边按内容自动调。数字右对齐，操作放在最后一列、悬停时出现。行高 44，内容很多时改为 36；行和行之间不画线，表头下面的线滚动后才出现。首次加载用骨架屏，按高度画满，最多 8 行；没有数据时用空状态。",
+              "content": "点表头排序，再点一下换方向，只有升和降两种。停在列边上时出现短线，拖动时变成通到底的品牌色线，松手前内容就跟着变宽；最窄 64，名称列 160，双击列边按内容自动调。数字右对齐，操作放在最后一列、悬停时出现。行高 44，内容很多时改为 36；行和行之间不画线，表头下面的线滚动后才出现。首次加载用骨架屏，按高度画满，最多 8 行；没有数据时用空状态。打不开的行整行变浅，例如离线时还没下载的，停上去用文字提示说明原因。",
               "textGrowth": "fixed-width"
             },
             {
@@ -80945,7 +81463,8 @@
                   "focus",
                   "drop",
                   "cut",
-                  "renaming"
+                  "renaming",
+                  "disabled"
                 ]
               },
               "children": [
@@ -83267,6 +83786,260 @@
                             {
                               "type": "frame",
                               "id": "l8SAYJ",
+                              "name": "操作列",
+                              "width": 48,
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "justifyContent": "end",
+                              "alignItems": "center"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ldRNI",
+                  "name": "格 不能用",
+                  "width": "fill_container",
+                  "gap": "$space-4",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EvGsV",
+                      "name": "状态",
+                      "width": 64,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NTtHc",
+                          "name": "状态名",
+                          "fill": "$color-text-secondary",
+                          "fontFamily": "$font-family-sans",
+                          "fontSize": "$font-size-xs",
+                          "fontWeight": "normal",
+                          "lineHeight": "$line-height-normal",
+                          "content": "不能用"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JqV7R",
+                      "name": "行位",
+                      "width": 960,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MmhJu",
+                          "name": "disabled",
+                          "width": "fill_container",
+                          "height": 44,
+                          "cornerRadius": "$radius-md",
+                          "reusable": {
+                            "state": "disabled"
+                          },
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ArgT0",
+                              "name": "选择列",
+                              "width": 40,
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "zPNQO",
+                                  "type": "ref",
+                                  "ref": "sySdr",
+                                  "name": "复选",
+                                  "variant": {
+                                    "value": "off",
+                                    "state": "disabled"
+                                  },
+                                  "descendants": {
+                                    "VaPR5": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "rpoUm",
+                              "name": "名称列",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "v6iEf",
+                                  "name": "类型图标",
+                                  "width": 16,
+                                  "height": 16,
+                                  "library": "lucide",
+                                  "icon": "file-text",
+                                  "fill": "$color-text-disabled"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "r8DwKR",
+                                  "name": "名称",
+                                  "width": "fill_container",
+                                  "fill": "$color-text-disabled",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-sm",
+                                  "fontWeight": "$font-weight-medium",
+                                  "lineHeight": "$line-height-normal",
+                                  "content": "项目计划",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ub7wh",
+                              "name": "状态列",
+                              "width": 112,
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "oo3Zw",
+                                  "type": "ref",
+                                  "ref": "yJraM",
+                                  "name": "状态",
+                                  "variant": {
+                                    "style": "subtle",
+                                    "tone": "success"
+                                  },
+                                  "opacity": 0.5,
+                                  "descendants": {
+                                    "jlTYZ": {
+                                      "content": "已完成"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "JF91l",
+                              "name": "负责人列",
+                              "width": 128,
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "XL78M",
+                                  "type": "ref",
+                                  "ref": "jsFft",
+                                  "name": "头像",
+                                  "variant": {
+                                    "type": "text",
+                                    "size": "sm"
+                                  },
+                                  "opacity": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "U2Fos",
+                                  "name": "负责人",
+                                  "fill": "$color-text-disabled",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-sm",
+                                  "fontWeight": "normal",
+                                  "lineHeight": "$line-height-normal",
+                                  "content": "张三"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hiCC8",
+                              "name": "时间列",
+                              "width": 144,
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r4vJ5O",
+                                  "name": "时间",
+                                  "fill": "$color-text-disabled",
+                                  "fontFamily": "$font-family-number",
+                                  "fontSize": "$font-size-sm",
+                                  "fontWeight": "normal",
+                                  "lineHeight": "$line-height-normal",
+                                  "content": "12-23 14:30"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FIARg",
+                              "name": "大小列",
+                              "width": 96,
+                              "height": "fill_container",
+                              "gap": "$space-2",
+                              "padding": [
+                                0,
+                                "$space-3"
+                              ],
+                              "justifyContent": "end",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Stu13",
+                                  "name": "大小",
+                                  "fill": "$color-text-disabled",
+                                  "fontFamily": "$font-family-number",
+                                  "fontSize": "$font-size-sm",
+                                  "fontWeight": "normal",
+                                  "lineHeight": "$line-height-normal",
+                                  "content": "2.4 MB"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "y4hyPo",
                               "name": "操作列",
                               "width": 48,
                               "height": "fill_container",
@@ -86278,7 +87051,7 @@
           "type": "frame",
           "id": "J6Mokf",
           "x": 1800,
-          "y": 3877,
+          "y": 3933,
           "name": "折叠面板",
           "theme": {
             "mode": "light"
@@ -89897,7 +90670,7 @@
           "type": "frame",
           "id": "De6iQ",
           "x": 0,
-          "y": 5504,
+          "y": 5560,
           "name": "小节_文件",
           "theme": {
             "mode": "light"
@@ -89940,7 +90713,7 @@
           "type": "frame",
           "id": "nKFKv",
           "x": 0,
-          "y": 5648,
+          "y": 5704,
           "name": "拖放区",
           "theme": {
             "mode": "light"
@@ -90321,7 +91094,7 @@
           "type": "frame",
           "id": "T3BlUf",
           "x": 1800,
-          "y": 5648,
+          "y": 5704,
           "name": "文件项",
           "theme": {
             "mode": "light"
@@ -93925,7 +94698,7 @@
           "type": "frame",
           "id": "yvGPj",
           "x": 0,
-          "y": 6211,
+          "y": 6267,
           "name": "传输进度",
           "theme": {
             "mode": "light"
@@ -95284,7 +96057,7 @@
           "type": "frame",
           "id": "Xpa3Q",
           "x": 0,
-          "y": 7455,
+          "y": 7511,
           "name": "小节_会话",
           "theme": {
             "mode": "light"
@@ -95327,7 +96100,7 @@
           "type": "frame",
           "id": "vQJD1",
           "x": 0,
-          "y": 7599,
+          "y": 7655,
           "name": "消息气泡",
           "theme": {
             "mode": "light"
@@ -97831,7 +98604,7 @@
           "type": "frame",
           "id": "ChZ4M",
           "x": 1800,
-          "y": 7599,
+          "y": 7655,
           "name": "消息输入栏",
           "theme": {
             "mode": "light"
@@ -99249,7 +100022,7 @@
           "type": "frame",
           "id": "G2fPyn",
           "x": 1800,
-          "y": 8447,
+          "y": 8503,
           "name": "会话提示",
           "theme": {
             "mode": "light"
