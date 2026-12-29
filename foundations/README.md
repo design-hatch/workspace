@@ -146,21 +146,11 @@ Pencil 的宽高不能绑定变量，所以 `size-` 是规格值：在组件里�
 
 | 标志 | 为什么不收录 | 项目怎么做 |
 |---|---|---|
-| Apple | [设计资源](https://developer.apple.com/design/resources/)的协议只许用来画自己应用的界面稿，不许分发 | 登录用系统提供的按钮，标志由系统画；画设计稿时自己下载，换掉占位图形 |
+| Apple | [设计资源](https://developer.apple.com/design/resources/)的协议只许用来画自己应用的界面稿，不许分发 | 画设计稿时自己下载，换掉占位图形 |
 | Apple Pay | 也是 Apple 的素材，不许分发 | 从 [Apple Pay 营销指南](https://developer.apple.com/apple-pay/marketing/)下载，付款按钮用系统提供的 |
 | 银联、云闪付 | [网站条款](https://cn.unionpay.com/upowhtml/cn/templates/websiteTerms/websiteTerms.html)要求有书面授权才能用 | 接通银联支付、取得授权以后，从银联拿官方文件 |
 
-Apple 的占位图形是 Lucide 的虚线圆圈 `circle-dashed`，只表示这里该放标志，不能带进成品，也不换成图标库里的苹果图标。用在这些地方：
-
-- 移动端组件库的 `第三方登录按钮 SocialLoginButton` 和 `第三方标志 SocialLogo`。iOS 上用微信登录时，通常还要提供 Apple 登录，所以按钮的位置、大小和文字都留着。
-- 桌面端组件库的 `菜单栏 MenuBar`，表示 macOS 屏幕顶部最左边的系统菜单。菜单栏由系统显示，项目里不需要画。
-
-Apple 登录按钮的其他规则依据[人机界面指南](https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple)：
-
-- 标志和文字同为纯黑或纯白，底色也只能是白或黑。这里统一用白底黑字，深色下不变。
-- 文字用官方的说法，登录写“通过 Apple 登录”，不写“Apple 登录”。
-- 按钮不能比其他登录按钮小，也不能要滚动才看得到。
-- 开发时优先用系统提供的按钮，自己画的按钮上架时会被审核。
+Apple 的占位图形是 Lucide 的虚线圆圈 `circle-dashed`，只表示这里该放标志，不能带进成品，也不换成图标库里的苹果图标。只用在桌面端组件库的 `菜单栏 MenuBar`，表示 macOS 屏幕顶部最左边的系统菜单。菜单栏由系统显示，项目里不需要画。
 
 新增其他平台的标志时：从官方网站下载，按 `logos/<平台>/<英文短名>.svg` 存放，在上表写明来源，再补上它的规则。官方文件转不成 SVG 时（例如带网格渐变），保留官方的 PNG 和源文件。只加正在用的，不提前囤。添加之前先看对方的条款，不许分发的不加，记到上面的表里。
 
@@ -198,7 +188,7 @@ Apple 登录按钮的其他规则依据[人机界面指南](https://developer.ap
 - [x] 圆角和边框
 - [x] 阴影和层级
 - [x] 图标：图标库、尺寸
-- [x] 第三方标志：微信、微信支付、支付宝；Apple 用占位图形
+- [x] 第三方标志：微信、微信支付、支付宝；桌面端菜单栏的 Apple 用占位图形
 - [x] 默认品牌商标：图形、标志、反色、组合，16、32、40、48、72 五种尺寸
 - [x] 动效：时长和缓动
 - [x] 文案语气：按钮、提示、错误、确认、空状态、表单、标点和用词，见 `writing.md`

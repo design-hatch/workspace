@@ -12167,7 +12167,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "用微信、Apple 账号登录时使用。微信标志来自官方文件，颜色、造型和留白都不能改，换品牌色和深色时也不变。Apple 的标志不允许随仓库分发，这里用虚线圆圈占位；开发时用系统提供的登录按钮，标志由系统画，文字只能写“通过 Apple 登录”。规则见 foundations 的“第三方标志”。",
+              "content": "用微信账号登录时使用。微信标志来自官方文件，颜色、造型和留白都不能改，换品牌色和深色时也不变。规则见 foundations 的“第三方标志”。",
               "textGrowth": "fixed-width"
             },
             {
@@ -12178,8 +12178,7 @@
               "gap": "$space-4",
               "reusable": {
                 "provider": [
-                  "wechat",
-                  "apple"
+                  "wechat"
                 ],
                 "type": [
                   "label",
@@ -12914,331 +12913,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "type": "frame",
-                  "id": "LEUJF",
-                  "name": "Apple",
-                  "gap": "$space-6",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "frame",
-                      "id": "JvZGo",
-                      "name": "平台",
-                      "width": 72,
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "NV35o",
-                          "name": "平台名",
-                          "fill": "$color-text-primary",
-                          "fontFamily": "$font-family-sans",
-                          "fontSize": "$font-size-md",
-                          "fontWeight": "$font-weight-medium",
-                          "lineHeight": "$line-height-normal",
-                          "content": "Apple"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "BtHOS",
-                      "name": "apple/label/default",
-                      "theme": {
-                        "mode": "light"
-                      },
-                      "height": 56,
-                      "effect": {
-                        "type": "shadow",
-                        "shadowType": "outer",
-                        "color": "$shadow-sm-color",
-                        "offset": {
-                          "x": 0,
-                          "y": "$shadow-sm-y"
-                        },
-                        "blur": "$shadow-sm-blur"
-                      },
-                      "fill": "#FFFFFF",
-                      "cornerRadius": "$radius-full",
-                      "reusable": {
-                        "provider": "apple",
-                        "type": "label",
-                        "state": "default"
-                      },
-                      "gap": "$space-2",
-                      "padding": [
-                        0,
-                        "$space-6"
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "wkyPl",
-                          "name": "标志",
-                          "width": 20,
-                          "height": 20,
-                          "library": "lucide",
-                          "icon": "circle-dashed",
-                          "fill": "#000000"
-                        },
-                        {
-                          "type": "text",
-                          "id": "rscBN",
-                          "name": "文字",
-                          "fill": "#000000",
-                          "fontFamily": "$font-family-sans",
-                          "fontSize": "$font-size-lg",
-                          "fontWeight": "$font-weight-semibold",
-                          "lineHeight": "$line-height-normal",
-                          "content": "通过 Apple 登录"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "x5MqC",
-                      "name": "apple/label/pressed",
-                      "theme": {
-                        "mode": "light"
-                      },
-                      "height": 56,
-                      "effect": {
-                        "type": "shadow",
-                        "shadowType": "outer",
-                        "color": "$shadow-sm-color",
-                        "offset": {
-                          "x": 0,
-                          "y": "$shadow-sm-y"
-                        },
-                        "blur": "$shadow-sm-blur"
-                      },
-                      "fill": [
-                        "#FFFFFF",
-                        "$color-bg-pressed"
-                      ],
-                      "cornerRadius": "$radius-full",
-                      "reusable": {
-                        "provider": "apple",
-                        "type": "label",
-                        "state": "pressed"
-                      },
-                      "gap": "$space-2",
-                      "padding": [
-                        0,
-                        "$space-6"
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "F2nyV",
-                          "name": "标志",
-                          "width": 20,
-                          "height": 20,
-                          "library": "lucide",
-                          "icon": "circle-dashed",
-                          "fill": "#000000"
-                        },
-                        {
-                          "type": "text",
-                          "id": "lpIIu",
-                          "name": "文字",
-                          "fill": "#000000",
-                          "fontFamily": "$font-family-sans",
-                          "fontSize": "$font-size-lg",
-                          "fontWeight": "$font-weight-semibold",
-                          "lineHeight": "$line-height-normal",
-                          "content": "通过 Apple 登录"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "tmxvl",
-                      "name": "apple/label/loading",
-                      "theme": {
-                        "mode": "light"
-                      },
-                      "height": 56,
-                      "effect": {
-                        "type": "shadow",
-                        "shadowType": "outer",
-                        "color": "$shadow-sm-color",
-                        "offset": {
-                          "x": 0,
-                          "y": "$shadow-sm-y"
-                        },
-                        "blur": "$shadow-sm-blur"
-                      },
-                      "fill": "#FFFFFF",
-                      "cornerRadius": "$radius-full",
-                      "reusable": {
-                        "provider": "apple",
-                        "type": "label",
-                        "state": "loading"
-                      },
-                      "gap": "$space-2",
-                      "padding": [
-                        0,
-                        "$space-6"
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "id": "uh6vx",
-                          "type": "ref",
-                          "ref": "J698dH",
-                          "name": "标志",
-                          "variant": {
-                            "tone": "neutral",
-                            "size": "md"
-                          }
-                        },
-                        {
-                          "type": "text",
-                          "id": "GebXC",
-                          "name": "文字",
-                          "fill": "#000000",
-                          "fontFamily": "$font-family-sans",
-                          "fontSize": "$font-size-lg",
-                          "fontWeight": "$font-weight-semibold",
-                          "lineHeight": "$line-height-normal",
-                          "content": "通过 Apple 登录"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "k6ZE2",
-                      "name": "apple/icon/default",
-                      "theme": {
-                        "mode": "light"
-                      },
-                      "width": 48,
-                      "height": 48,
-                      "effect": {
-                        "type": "shadow",
-                        "shadowType": "outer",
-                        "color": "$shadow-sm-color",
-                        "offset": {
-                          "x": 0,
-                          "y": "$shadow-sm-y"
-                        },
-                        "blur": "$shadow-sm-blur"
-                      },
-                      "fill": "#FFFFFF",
-                      "cornerRadius": "$radius-full",
-                      "reusable": {
-                        "provider": "apple",
-                        "type": "icon",
-                        "state": "default"
-                      },
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "H03v4",
-                          "name": "标志",
-                          "width": 22,
-                          "height": 22,
-                          "library": "lucide",
-                          "icon": "circle-dashed",
-                          "fill": "#000000"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "gc32W",
-                      "name": "apple/icon/pressed",
-                      "theme": {
-                        "mode": "light"
-                      },
-                      "width": 48,
-                      "height": 48,
-                      "effect": {
-                        "type": "shadow",
-                        "shadowType": "outer",
-                        "color": "$shadow-sm-color",
-                        "offset": {
-                          "x": 0,
-                          "y": "$shadow-sm-y"
-                        },
-                        "blur": "$shadow-sm-blur"
-                      },
-                      "fill": [
-                        "#FFFFFF",
-                        "$color-bg-pressed"
-                      ],
-                      "cornerRadius": "$radius-full",
-                      "reusable": {
-                        "provider": "apple",
-                        "type": "icon",
-                        "state": "pressed"
-                      },
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "icon",
-                          "id": "sBvQS",
-                          "name": "标志",
-                          "width": 22,
-                          "height": 22,
-                          "library": "lucide",
-                          "icon": "circle-dashed",
-                          "fill": "#000000"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "NECgv",
-                      "name": "apple/icon/loading",
-                      "theme": {
-                        "mode": "light"
-                      },
-                      "width": 48,
-                      "height": 48,
-                      "effect": {
-                        "type": "shadow",
-                        "shadowType": "outer",
-                        "color": "$shadow-sm-color",
-                        "offset": {
-                          "x": 0,
-                          "y": "$shadow-sm-y"
-                        },
-                        "blur": "$shadow-sm-blur"
-                      },
-                      "fill": "#FFFFFF",
-                      "cornerRadius": "$radius-full",
-                      "reusable": {
-                        "provider": "apple",
-                        "type": "icon",
-                        "state": "loading"
-                      },
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "id": "xj9Hx",
-                          "type": "ref",
-                          "ref": "J698dH",
-                          "name": "标志",
-                          "variant": {
-                            "tone": "neutral",
-                            "size": "md"
-                          }
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             },
@@ -13263,7 +12937,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "第三方标志：列表里表示已绑定的账号时用，放进列表项的“图标底”。宽高 28，微信标志宽 24；Apple 的是占位用的虚线圆圈，自带白底，深色下也不变，由项目换成官方标志。它不是登录按钮，登录仍用上面的按钮。",
+              "content": "第三方标志：列表里表示已绑定的账号时用，放进列表项的“图标底”。宽高 28，微信标志宽 24。它不是登录按钮，登录仍用上面的按钮。",
               "textGrowth": "fixed-width"
             },
             {
@@ -13273,8 +12947,7 @@
               "gap": "$space-6",
               "reusable": {
                 "provider": [
-                  "wechat",
-                  "apple"
+                  "wechat"
                 ]
               },
               "children": [
@@ -13405,32 +13078,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "type": "frame",
-                  "id": "AZuZd",
-                  "name": "apple",
-                  "width": 28,
-                  "height": 28,
-                  "fill": "#FFFFFF",
-                  "cornerRadius": "$radius-full",
-                  "reusable": {
-                    "provider": "apple"
-                  },
-                  "justifyContent": "center",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "icon",
-                      "id": "jZuUy",
-                      "name": "标志",
-                      "width": 18,
-                      "height": 18,
-                      "library": "lucide",
-                      "icon": "circle-dashed",
-                      "fill": "#000000"
-                    }
-                  ]
                 }
               ]
             }
@@ -13440,7 +13087,7 @@
           "type": "frame",
           "id": "Z6cYI",
           "x": 0,
-          "y": 1699,
+          "y": 1627,
           "name": "支付方式标志",
           "theme": {
             "mode": "light"

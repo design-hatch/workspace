@@ -7185,18 +7185,6 @@
                                   "width": "fill_container"
                                 },
                                 {
-                                  "id": "an99Z",
-                                  "type": "ref",
-                                  "ref": "j:d5f5Cw",
-                                  "name": "通过 Apple 登录按钮",
-                                  "variant": {
-                                    "provider": "apple",
-                                    "type": "label",
-                                    "state": "default"
-                                  },
-                                  "width": "fill_container"
-                                },
-                                {
                                   "id": "q5nLhc",
                                   "type": "ref",
                                   "ref": "j:skIh6",
@@ -7254,7 +7242,7 @@
                       "fontSize": "$j:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$j:line-height-normal",
-                      "content": "最常用的方式放第一个，用主要按钮。第三方的图标只是占位，换成各平台要求的样式；没有账号的自动注册。",
+                      "content": "最常用的方式放第一个，用主要按钮。第三方的标志用官方文件，不改颜色和造型；没有账号的自动注册。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7543,17 +7531,6 @@
                                   "name": "微信",
                                   "variant": {
                                     "provider": "wechat",
-                                    "type": "icon",
-                                    "state": "default"
-                                  }
-                                },
-                                {
-                                  "id": "s6AeHB",
-                                  "type": "ref",
-                                  "ref": "j:d5f5Cw",
-                                  "name": "Apple",
-                                  "variant": {
-                                    "provider": "apple",
                                     "type": "icon",
                                     "state": "default"
                                   }
@@ -28373,46 +28350,6 @@
                                         "j:FqwuC": {
                                           "enabled": true,
                                           "content": "已绑定"
-                                        }
-                                      }
-                                    },
-                                    {
-                                      "id": "FEnCP",
-                                      "type": "ref",
-                                      "ref": "j:i7HdXR",
-                                      "name": "分割线",
-                                      "width": "fill_container",
-                                      "variant": {
-                                        "type": "inset-icon"
-                                      }
-                                    },
-                                    {
-                                      "id": "FF3oD",
-                                      "type": "ref",
-                                      "ref": "j:M8rac",
-                                      "name": "Apple",
-                                      "variant": {
-                                        "leading": "icon",
-                                        "lines": "one",
-                                        "state": "default"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "j:s5YAkV": {
-                                          "id": "m99X1W",
-                                          "type": "ref",
-                                          "ref": "j:dfsNY",
-                                          "name": "前置图标",
-                                          "variant": {
-                                            "provider": "apple"
-                                          }
-                                        },
-                                        "j:A1C4F": {
-                                          "content": "Apple"
-                                        },
-                                        "j:FqwuC": {
-                                          "enabled": true,
-                                          "content": "未绑定"
                                         }
                                       }
                                     }
