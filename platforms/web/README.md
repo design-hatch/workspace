@@ -6,9 +6,9 @@
 
 | 文件 | 内容 |
 |---|---|
-| `web.lib.pen` | 组件库：全部组件和一份共用变量，不依赖其他文件，项目取用这一个就够 |
+| `web.lib.pen` | 组件库：全部组件和一份共用变量。项目取用这一个，再带上 `assets/logos/`，里面是支付宝的标志 |
 | `web-layouts.pen` | 布局，组件和变量都引用 `web.lib.pen`，要和组件库、`assets/` 放在同一个目录 |
-| `assets/` | 网站端用到的图片：`cover.png` 是封面，`photos/` 是照片，`illustrations/` 是插画。只有布局引用，只取用组件库时不需要 |
+| `assets/` | 网站端用到的图片：`cover.png` 是封面，`photos/` 是照片，`illustrations/` 是插画。只有布局引用，只取用组件库时不需要，`logos/` 除外 |
 
 ## 组件库里的页面
 

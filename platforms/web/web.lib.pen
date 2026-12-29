@@ -15958,7 +15958,7 @@
                       "fill": {
                         "type": "image",
                         "enabled": true,
-                        "url": "../../foundations/logos/alipay/symbol-color.png",
+                        "url": "assets/logos/alipay.png",
                         "mode": "contain"
                       }
                     }

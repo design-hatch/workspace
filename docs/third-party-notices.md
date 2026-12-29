@@ -4,7 +4,7 @@
 
 ## 商标
 
-微信、微信支付、支付宝的名称和标志归各自的公司所有，文件在 `foundations/logos/`，组件库里也画了它们。收录它们只是为了在界面里指代对应的登录和支付方式。来源和使用规则见 `foundations/README.md` 的“第三方标志”。
+微信、微信支付、支付宝的名称和标志归各自的公司所有，文件在 `foundations/logos/`，支付宝的标志在各端的 `assets/logos/` 另有一份，组件库里也画了它们。收录它们只是为了在界面里指代对应的登录和支付方式。来源和使用规则见 `foundations/README.md` 的“第三方标志”。
 
 文字里提到的 Apple、macOS、Windows、Android 等名称也归各自的公司所有。
 
