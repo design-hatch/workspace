@@ -32,6 +32,8 @@
 
 `tokens.json` 是 `foundations.pen` 里变量的副本，供 `ui` 仓库生成代码主题，不手改。改完变量并同步到各端组件库以后，在 Pencil MCP 里对 `foundations.pen` 运行 `eval(ReadAsset("export-tokens.js"))` 重新导出，和 `foundations.pen` 一起提交。
 
+项目换过品牌色以后，不用手抄：在 Pencil MCP 里对项目自己的 `<端>.lib.pen` 运行 `export-brand.js` 的全部内容，把打印出来的 CSS 存成项目的 `brand.css`，写在主题之后。它只导出 `palette-brand-` 和下面“换肤”里要确认的四个语义色。
+
 ## 视觉基调
 
 冷白底、白卡片、柔和的影子，靠底色和影子分层，不靠描边。默认品牌色是蓝色，主要用在主操作和选中状态上，其余保持中性。
