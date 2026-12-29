@@ -107566,7 +107566,7 @@
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "磁盘空间不足"
+                                      "content": "磁盘空间不够"
                                     }
                                   ]
                                 },
@@ -107630,7 +107630,7 @@
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "磁盘空间不足"
+                                      "content": "磁盘空间不够"
                                     }
                                   ]
                                 },
@@ -108801,7 +108801,7 @@
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "磁盘空间不足"
+                                      "content": "磁盘空间不够"
                                     }
                                   ]
                                 },
@@ -108865,7 +108865,7 @@
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "磁盘空间不足"
+                                      "content": "磁盘空间不够"
                                     }
                                   ]
                                 },
