@@ -13,6 +13,7 @@ platforms/       各端的组件和布局，每个端的 README 是它的覆盖�
   admin/         Web 管理后台
   desktop/       Windows / macOS 桌面应用
   web/           官网和 H5
+docs/            说明文件：第三方声明
 ```
 
 ## 设计原则
@@ -73,7 +74,7 @@ platforms/       各端的组件和布局，每个端的 README 是它的覆盖�
 
 ## 许可
 
-设计文件、文档和图片用 [MIT 许可证](LICENSE)，可以自由使用、修改和用在商业项目里。图标取自 Lucide 等项目，它们的许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+设计文件、文档和图片用 [MIT 许可证](LICENSE)，可以自由使用、修改和用在商业项目里。图标取自 Lucide 等项目，它们的许可证见[第三方声明](docs/third-party-notices.md)。
 
 示例照片和插画由 AI 生成，里面的人物是虚构的。
 
