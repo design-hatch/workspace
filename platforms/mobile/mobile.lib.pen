@@ -13550,7 +13550,7 @@
                       "fill": {
                         "type": "image",
                         "enabled": true,
-                        "url": "../../foundations/logos/alipay/symbol-color.png",
+                        "url": "assets/logos/alipay.png",
                         "mode": "contain"
                       }
                     }
@@ -20399,7 +20399,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "用于从少量选项里选一个，选项超过五个时改用选择器。",
+              "content": "用于从少量选项里选一个，选项超过五个时改用选择器。选项写在列表项里时不放单选，选中的那一行右侧显示对勾。",
               "textGrowth": "fixed-width"
             },
             {
@@ -26688,7 +26688,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "一周从周一开始。选范围时先点开始日，再点结束日。今天用圆点标记。",
+              "content": "一周从周一开始。选范围时先点开始日，再点结束日。今天用圆点标记，以服务器时间为准时跟着服务器走。上个月、下个月露出来的日子，选不了的也用“禁用”，不用“非本月”：“非本月”更深，看着像能点。",
               "textGrowth": "fixed-width"
             },
             {
@@ -36670,7 +36670,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "3 到 5 步。空间紧张时用紧凑样式，需要说明每一步时用纵向样式。",
+              "content": "3 到 5 步；只有 2 步时用紧凑样式。空间紧张时也用紧凑样式，需要说明每一步时用纵向样式。",
               "textGrowth": "fixed-width"
             },
             {
@@ -44924,6 +44924,143 @@
                       }
                     }
                   ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UOXSC",
+                  "name": "格 尾部文字强调",
+                  "width": 343,
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mwJJz",
+                      "name": "状态名",
+                      "fill": "$color-text-secondary",
+                      "fontFamily": "$font-family-sans",
+                      "fontSize": "$font-size-xs",
+                      "fontWeight": "normal",
+                      "lineHeight": "$line-height-normal",
+                      "content": "尾部文字要突出：现在生效的加粗，和自己有关的用品牌色"
+                    },
+                    {
+                      "id": "av14d",
+                      "type": "ref",
+                      "ref": "cisEd",
+                      "name": "尾部文字强调分组",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BDPzq": {
+                          "enabled": false
+                        },
+                        "q3W7v": {
+                          "height": "fit_content",
+                          "children": [
+                            {
+                              "id": "hb15T",
+                              "type": "ref",
+                              "ref": "M8rac",
+                              "name": "提前 3 天以上",
+                              "width": "fill_container",
+                              "variant": {
+                                "leading": "none",
+                                "lines": "one",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "wWHIT": {
+                                  "content": "提前 3 天以上"
+                                },
+                                "g9OY9G": {
+                                  "content": "全额退"
+                                },
+                                "Abi9A": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "z8PzEC",
+                              "type": "ref",
+                              "ref": "i7HdXR",
+                              "name": "分割线",
+                              "variant": {
+                                "type": "inset"
+                              },
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "bs9RL",
+                              "type": "ref",
+                              "ref": "M8rac",
+                              "name": "提前 1 到 3 天",
+                              "width": "fill_container",
+                              "variant": {
+                                "leading": "none",
+                                "lines": "two",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "V96pX": {
+                                  "content": "提前 1 到 3 天"
+                                },
+                                "q3u31": {
+                                  "content": "现在是这一档"
+                                },
+                                "KGtNC": {
+                                  "content": "退一半",
+                                  "fill": "$color-text-primary",
+                                  "fontWeight": "$font-weight-semibold"
+                                },
+                                "AGODt": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "iroad",
+                              "type": "ref",
+                              "ref": "i7HdXR",
+                              "name": "分割线",
+                              "variant": {
+                                "type": "inset"
+                              },
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "Pcg6P",
+                              "type": "ref",
+                              "ref": "M8rac",
+                              "name": "第 12 位",
+                              "width": "fill_container",
+                              "variant": {
+                                "leading": "none",
+                                "lines": "one",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "wWHIT": {
+                                  "content": "第 12 位"
+                                },
+                                "g9OY9G": {
+                                  "content": "轮到你了",
+                                  "fill": "$color-brand-text",
+                                  "fontWeight": "$font-weight-medium"
+                                },
+                                "Abi9A": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "uztVE": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
                 }
               ]
             }
@@ -49649,7 +49786,7 @@
           "type": "frame",
           "id": "S9HF0R",
           "x": 0,
-          "y": 1522,
+          "y": 1555,
           "name": "图文列表项",
           "theme": {
             "mode": "light"
@@ -50321,7 +50458,7 @@
           "type": "frame",
           "id": "IluT7",
           "x": 0,
-          "y": 1986,
+          "y": 2019,
           "name": "图文卡片",
           "theme": {
             "mode": "light"
@@ -57361,7 +57498,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "成对写出名称和内容，只看不改，例如提交前的确认、详情里的基本信息。内容靠右，最多两行；更长的改用上下排。能复制或能点开的，打开尾部图标。",
+              "content": "成对写出名称和内容，只看不改，例如提交前的确认、详情里的基本信息。内容靠右，最多两行；更长的改用上下排。能复制或能点开的，打开尾部图标。费用这类要加总的，最后一行用合计行；要留意的一项，内容用警告的文字色。",
               "textGrowth": "fixed-width"
             },
             {
@@ -57379,7 +57516,8 @@
                   "reusable": {
                     "layout": [
                       "inline",
-                      "stacked"
+                      "stacked",
+                      "total"
                     ]
                   },
                   "children": [
@@ -57558,6 +57696,79 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "b8gnb",
+                          "name": "格 合计行",
+                          "width": 311,
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ks0oY",
+                              "name": "状态名",
+                              "fill": "$color-text-secondary",
+                              "fontFamily": "$font-family-sans",
+                              "fontSize": "$font-size-xs",
+                              "fontWeight": "normal",
+                              "lineHeight": "$line-height-normal",
+                              "content": "合计行，只放最后一行"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MO0ir",
+                              "name": "total",
+                              "width": "fill_container",
+                              "reusable": {
+                                "layout": "total"
+                              },
+                              "gap": "$space-4",
+                              "padding": [
+                                "$space-2",
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "XTJEN",
+                                  "name": "名称",
+                                  "fill": "$color-text-primary",
+                                  "fontFamily": "$font-family-sans",
+                                  "fontSize": "$font-size-lg",
+                                  "fontWeight": "$font-weight-semibold",
+                                  "lineHeight": "$line-height-normal",
+                                  "content": "合计"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "og7Xo",
+                                  "name": "内容行",
+                                  "width": "fill_container",
+                                  "gap": "$space-2",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "nST18",
+                                      "name": "内容",
+                                      "width": "fill_container",
+                                      "fill": "$color-text-primary",
+                                      "fontFamily": "$font-family-sans",
+                                      "fontSize": "$font-size-xl",
+                                      "fontWeight": "$font-weight-bold",
+                                      "lineHeight": "$line-height-normal",
+                                      "textAlign": "right",
+                                      "content": "¥100",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -57713,7 +57924,7 @@
                       "height": "fit_content",
                       "children": [
                         {
-                          "id": "Ty2vz",
+                          "id": "JJIGU",
                           "type": "ref",
                           "ref": "Z6lByF",
                           "name": "提交时间",
@@ -57731,7 +57942,26 @@
                           }
                         },
                         {
-                          "id": "dzW8e",
+                          "id": "d5MOY",
+                          "type": "ref",
+                          "ref": "Z6lByF",
+                          "name": "材料",
+                          "variant": {
+                            "layout": "inline"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "T1RWC": {
+                              "content": "材料"
+                            },
+                            "xcSza": {
+                              "content": "还缺一张照片",
+                              "fill": "$color-warning-text"
+                            }
+                          }
+                        },
+                        {
+                          "id": "P8gDhO",
                           "type": "ref",
                           "ref": "Z6lByF",
                           "name": "备注",
@@ -57745,6 +57975,74 @@
                             },
                             "i7YR7": {
                               "content": "孩子第一次参加，想安排在队伍前面。如果下雨改期，请提前一天电话通知。"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "U0A0uT",
+                  "type": "ref",
+                  "ref": "KJHVO",
+                  "name": "费用明细",
+                  "width": 343,
+                  "descendants": {
+                    "g10r5P": {
+                      "height": "fit_content",
+                      "children": [
+                        {
+                          "id": "QzFc9",
+                          "type": "ref",
+                          "ref": "Z6lByF",
+                          "name": "报名费，2 人",
+                          "variant": {
+                            "layout": "inline"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "T1RWC": {
+                              "content": "报名费，2 人"
+                            },
+                            "xcSza": {
+                              "content": "¥120"
+                            }
+                          }
+                        },
+                        {
+                          "id": "HX266",
+                          "type": "ref",
+                          "ref": "Z6lByF",
+                          "name": "会员优惠",
+                          "variant": {
+                            "layout": "inline"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "T1RWC": {
+                              "content": "会员优惠"
+                            },
+                            "xcSza": {
+                              "content": "-¥20"
+                            }
+                          }
+                        },
+                        {
+                          "id": "Y3xdQC",
+                          "type": "ref",
+                          "ref": "Z6lByF",
+                          "name": "合计",
+                          "variant": {
+                            "layout": "total"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "XTJEN": {
+                              "content": "合计"
+                            },
+                            "nST18": {
+                              "content": "¥100"
                             }
                           }
                         }
@@ -61175,7 +61473,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "放补充内容或少量选项，下拉或点遮罩关闭。内容超过屏幕九成高时改用新页面。标题右边默认是关闭；筛选这类有“重置”的弹层，打开“文字操作”并隐藏关闭，下面只留一个主要按钮。",
+              "content": "放补充内容或少量选项，下拉或点遮罩关闭。内容超过屏幕九成高时改用新页面。标题右边默认是关闭；筛选这类有“重置”的弹层，打开“文字操作”并隐藏关闭，下面只留一个主要按钮。里面只放列表时，列表项直接放、中间插分割线；和文字、按钮混排时才放进列表分组。",
               "textGrowth": "fixed-width"
             },
             {
@@ -61535,6 +61833,294 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "frame",
+              "id": "Yf62p",
+              "name": "用法示例",
+              "gap": "$space-8",
+              "padding": [
+                "$space-4",
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iQkbJ",
+                  "name": "格 只放列表",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZoWcm",
+                      "name": "状态名",
+                      "fill": "$color-text-secondary",
+                      "fontFamily": "$font-family-sans",
+                      "fontSize": "$font-size-xs",
+                      "fontWeight": "normal",
+                      "lineHeight": "$line-height-normal",
+                      "content": "只放列表：内容插槽的左右边距和间隔改成 0"
+                    },
+                    {
+                      "id": "lTDy5",
+                      "type": "ref",
+                      "ref": "n7twQ",
+                      "name": "只放列表",
+                      "variant": {
+                        "type": "basic"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "le45G": {
+                          "content": "接下来"
+                        },
+                        "myi5Y": {
+                          "height": "fit_content",
+                          "gap": 0,
+                          "padding": [
+                            "$space-2",
+                            0,
+                            "$space-4",
+                            0
+                          ],
+                          "children": [
+                            {
+                              "id": "cRBDX",
+                              "type": "ref",
+                              "ref": "M8rac",
+                              "name": "第 87 号",
+                              "width": "fill_container",
+                              "variant": {
+                                "leading": "none",
+                                "lines": "two",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "V96pX": {
+                                  "content": "第 87 号"
+                                },
+                                "q3u31": {
+                                  "content": "周末徒步"
+                                },
+                                "KGtNC": {
+                                  "content": "下一个",
+                                  "fill": "$color-brand-text",
+                                  "fontWeight": "$font-weight-medium"
+                                },
+                                "AGODt": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "vGlOd",
+                              "type": "ref",
+                              "ref": "i7HdXR",
+                              "name": "分割线",
+                              "variant": {
+                                "type": "inset"
+                              },
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "roQ8f",
+                              "type": "ref",
+                              "ref": "M8rac",
+                              "name": "第 88 号",
+                              "width": "fill_container",
+                              "variant": {
+                                "leading": "none",
+                                "lines": "two",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "V96pX": {
+                                  "content": "第 88 号"
+                                },
+                                "q3u31": {
+                                  "content": "亲子手工"
+                                },
+                                "KGtNC": {
+                                  "content": "2 分钟后"
+                                },
+                                "AGODt": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "fBfmg",
+                              "type": "ref",
+                              "ref": "i7HdXR",
+                              "name": "分割线",
+                              "variant": {
+                                "type": "inset"
+                              },
+                              "width": "fill_container"
+                            },
+                            {
+                              "id": "wmyK1",
+                              "type": "ref",
+                              "ref": "M8rac",
+                              "name": "第 89 号",
+                              "width": "fill_container",
+                              "variant": {
+                                "leading": "none",
+                                "lines": "two",
+                                "state": "default"
+                              },
+                              "descendants": {
+                                "V96pX": {
+                                  "content": "第 89 号"
+                                },
+                                "q3u31": {
+                                  "content": "读书会"
+                                },
+                                "KGtNC": {
+                                  "content": "5 分钟后"
+                                },
+                                "AGODt": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V0lFwx",
+                  "name": "格 和别的内容混排",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QlM6n",
+                      "name": "状态名",
+                      "fill": "$color-text-secondary",
+                      "fontFamily": "$font-family-sans",
+                      "fontSize": "$font-size-xs",
+                      "fontWeight": "normal",
+                      "lineHeight": "$line-height-normal",
+                      "content": "和文字、按钮混排：放进列表分组，换凹陷底色，去掉影子"
+                    },
+                    {
+                      "id": "M0uGr",
+                      "type": "ref",
+                      "ref": "n7twQ",
+                      "name": "和别的内容混排",
+                      "variant": {
+                        "type": "action"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "x7tQq7": {
+                          "content": "改集合地点"
+                        },
+                        "jKptq": {
+                          "height": "fit_content",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vPsng",
+                              "name": "说明文字",
+                              "width": "fill_container",
+                              "fill": "$color-text-secondary",
+                              "fontFamily": "$font-family-sans",
+                              "fontSize": "$font-size-md",
+                              "fontWeight": "normal",
+                              "lineHeight": "$line-height-normal",
+                              "content": "改了以后会通知同行的人。",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "id": "xNYfB",
+                              "type": "ref",
+                              "ref": "cisEd",
+                              "name": "可选地点",
+                              "width": "fill_container",
+                              "descendants": {
+                                "BDPzq": {
+                                  "enabled": false
+                                },
+                                "q3W7v": {
+                                  "height": "fit_content",
+                                  "fill": "$color-bg-sunken",
+                                  "effect": [],
+                                  "children": [
+                                    {
+                                      "id": "HKHOH",
+                                      "type": "ref",
+                                      "ref": "M8rac",
+                                      "name": "公园东门",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "leading": "none",
+                                        "lines": "one",
+                                        "state": "selected"
+                                      },
+                                      "descendants": {
+                                        "PFXte": {
+                                          "content": "公园东门"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "w6umRR",
+                                      "type": "ref",
+                                      "ref": "i7HdXR",
+                                      "name": "分割线",
+                                      "variant": {
+                                        "type": "inset"
+                                      },
+                                      "width": "fill_container"
+                                    },
+                                    {
+                                      "id": "EYKTu",
+                                      "type": "ref",
+                                      "ref": "M8rac",
+                                      "name": "地铁站 2 号口",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "leading": "none",
+                                        "lines": "one",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "wWHIT": {
+                                          "content": "地铁站 2 号口"
+                                        },
+                                        "g9OY9G": {
+                                          "enabled": false
+                                        },
+                                        "Abi9A": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                "uztVE": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -61542,7 +62128,7 @@
           "type": "frame",
           "id": "JpQLe",
           "x": 1800,
-          "y": 870,
+          "y": 1283,
           "name": "操作菜单",
           "theme": {
             "mode": "light"
@@ -62227,7 +62813,7 @@
           "type": "frame",
           "id": "MfY7W",
           "x": 1800,
-          "y": 1651,
+          "y": 2064,
           "name": "加载",
           "theme": {
             "mode": "light"
@@ -63448,7 +64034,7 @@
           "type": "frame",
           "id": "RAV69",
           "x": 1800,
-          "y": 2232,
+          "y": 2645,
           "name": "骨架屏",
           "theme": {
             "mode": "light"
@@ -65628,7 +66214,7 @@
           "type": "frame",
           "id": "ICOho",
           "x": 1800,
-          "y": 3587,
+          "y": 4000,
           "name": "整页状态",
           "theme": {
             "mode": "light"
