@@ -3982,7 +3982,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "窗口可以随意拉大拉小，内容要跟着重排，不能只是裁掉。变窄时依次让出空间：先收检查器（窄于 968），再把侧边栏收成图标栏（窄于 900，三栏窄于 920），最后隐藏次要的列和按钮；变宽时按相反顺序恢复。"
+              "content": "窗口可以随意拉大拉小，内容要跟着重排，不能只是裁掉。变窄时先收检查器（窄于 968），再把侧边栏收成图标栏（窄于 900，三栏窄于 920）；变宽时按相反顺序恢复。表格和标题行各看自己有多宽，放不下就先藏次要的列、把按钮收进“更多”。"
             },
             {
               "type": "frame",
@@ -4888,7 +4888,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "首次打开的大小，约为屏幕的四分之三并居中。以后打开时恢复上次的位置和大小；上次的屏幕已经拔掉时，回到主屏幕。",
+                      "content": "首次打开是 1104 × 688，居中；屏幕放不下时缩小到放得下。以后打开时恢复上次的位置和大小；上次的屏幕已经拔掉时，回到主屏幕。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -5801,7 +5801,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "同一个应用在两个系统上，颜色、间距和内容完全相同，只有标题栏、窗口按钮、菜单、快捷键写法和对话框按钮的顺序跟随系统习惯。"
+              "content": "同一个应用在两个系统上，颜色、间距和内容基本相同，跟随系统习惯的有窗口圆角和按钮、标题栏、通知的位置、菜单、快捷键、图标栏的宽度，以及底部按钮的顺序和样式。"
             },
             {
               "type": "frame",
@@ -6750,7 +6750,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "标题栏单独一行，放前进后退、搜索、通知和窗口按钮。菜单在标题栏下面，也可以平时隐藏，按 Alt 键显示。关掉最后一个窗口就退出；需要留在后台的，收进系统托盘。",
+                      "content": "标题栏单独一行，放前进后退、搜索、通知和窗口按钮。菜单在标题栏下面，一直显示，按 Alt 键停到菜单上。关掉最后一个窗口就退出；需要留在后台的，收进系统托盘。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -7474,7 +7474,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "从点开图标到能用的过程。1 秒内能打开主窗口就不显示启动画面；欢迎页只在没有打开任何文件时出现；引导只在第一次使用时出现，随时可以跳过。"
+              "content": "从点开图标到能用的过程。1 秒内能打开主窗口就不显示启动画面。打开应用时照偏好设置里选的做；选的是“恢复上次的窗口”、又没有能恢复的，并且“启动时显示这个窗口”勾着，才出现欢迎页，没勾就打开收件箱。引导只在第一次使用时出现，随时可以跳过。"
             },
             {
               "type": "frame",
@@ -8772,7 +8772,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "登录单独用一个小窗口，不能缩放，登录成功后关掉它再打开主窗口。能用浏览器登录的优先用浏览器，已经登录过的网站不用再输一次密码。"
+              "content": "登录单独用一个小窗口，不能缩放，登录成功后先打开主窗口，再关掉它。也可以用浏览器登录，已经登录过的网站不用再输一次密码。"
             },
             {
               "type": "frame",
@@ -9114,7 +9114,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "打开时光标已经在邮箱框里，回车跳到密码，再回车登录。没填完时登录按钮不能点。内容从上往下排，多出错误说明时标题和输入框的位置不动。",
+                      "content": "打开时光标已经在邮箱框里，回车跳到密码，再回车登录。没填完时登录按钮不能点。内容从上往下排，多出错误说明时，它上面的标题和输入框位置不动。邮箱格式不对时写在邮箱框下面，密码框往下让。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -12841,7 +12841,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "左边文件树、右边当前文件夹，两边选中同步，文件夹排在文件前面。每格最窄 144，间隔 16，一行放几个按宽度自动算。按空格预览，回车改名（Windows 按 F2）；拖到左边的文件夹上可以移动。",
+                      "content": "左边文件树、右边当前文件夹，左边停在右边打开的文件夹上，文件夹排在文件前面。每格最窄 144，间隔 16，一行放几个按宽度自动算。按空格预览，图片是看大图。不是图片的，在原处看一眼：中间是大图标（96）、名称，下面一行是大小和修改时间（文件夹写有几项），再下面是次要按钮“打开”；再按一次空格或 Esc 回来。回车改名（Windows 按 F2）；拖到左边的文件夹上可以移动。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -14082,7 +14082,7 @@
           "type": "frame",
           "id": "p7Ppd",
           "x": 0,
-          "y": 2133,
+          "y": 2154,
           "name": "布局_会话",
           "theme": {
             "w:mode": "light"
@@ -14746,7 +14746,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "侧边栏收成图标栏，把宽度让给会话；消息直接放在窗口底色上，输入框单独一张卡。输入框一直有光标，打开就能写；⌘ 加数字键切换到第几个会话。",
+                      "content": "侧边栏收成图标栏，把宽度让给会话；消息直接放在窗口底色上，输入框单独一张卡。打开、点一个会话、发出一条以后，光标都在输入框里，直接就能写；用方向键换会话时，光标留在列表里。⌘ 加数字键切换到第几个会话。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -16176,7 +16176,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "长时间停留、专注创作的页面。内容放在最中间，工具尽量少占地方；边写边自动保存，任何操作都能撤销。"
+              "content": "长时间停留、专注创作的页面。内容放在最中间，工具尽量少占地方；边写边自动保存，正文和画布上的改动都能撤销。"
             },
             {
               "type": "frame",
@@ -18072,7 +18072,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "能自动保存的不用问，直接关。只有新建后还没起名、或者保存失败时才弹出，写明原因和会丢掉哪一段。关闭整个窗口时，把没保存的一次列完，每个都能单独选保存或不保存。",
+                      "content": "能自动保存的不用问，直接关。只有新建后还没起名、或者保存失败时才弹出，写明原因和会丢掉哪一段。关闭整个窗口时，把没保存的一次列完，每个都能单独选保存或不保存。还没起名的，点保存以后再一份一份问名称。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -21063,7 +21063,7 @@
                                                   "fontSize": "$w:font-size-sm",
                                                   "fontWeight": "$w:font-weight-medium",
                                                   "lineHeight": "$w:line-height-normal",
-                                                  "content": "显示或隐藏窗口",
+                                                  "content": "显示或隐藏主窗口",
                                                   "textGrowth": "fixed-width"
                                                 },
                                                 {
@@ -21707,7 +21707,7 @@
               "fontSize": "$w:font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$w:line-height-normal",
-              "content": "主窗口之外的小界面，用完就走。不出现在任务栏或程序坞里，按 Esc 或点别处就收起；记住上次的位置，换了显示器也不会跑到屏幕外。"
+              "content": "主窗口之外的小界面，用完就走。不出现在任务栏或程序坞里，按 Esc 或点别处就收起，悬浮窗除外，点它自己的关闭才收起；悬浮窗和快速输入记住上次的位置，换了显示器也不会跑到屏幕外。"
             },
             {
               "type": "frame",
@@ -22793,7 +22793,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "一直在最上层，尽量小，拖任意空白处都能移动，靠近屏幕边缘自动吸附。鼠标移开几秒后变成半透明，不挡视线。",
+                      "content": "默认在最上层，便签可以取消置顶；尽量小，拖任意空白处都能移动，靠近屏幕边缘自动吸附。鼠标移开几秒后变成半透明，不挡视线。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -23477,7 +23477,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "只在空闲时弹出，不抢正在输入的焦点。更新内容写用户能感觉到的变化，不写内部编号。",
+                      "content": "自动更新打开时不弹这个窗口，直接在后台下载，下载好了出横幅，退出时安装；关掉自动更新时，才在空闲时弹出，不抢正在输入的焦点。更新内容写用户能感觉到的变化，不写内部编号。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -24592,7 +24592,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "用到功能时才申请，先说明用途再跳到系统设置。拒绝后其他功能照常可用，在对应的位置再提示一次。",
+                      "content": "第一次用到需要权限的功能时打开，一次列完，先说明用途再跳到系统设置。不打开也能用，没打开的在用到的地方再提示一次，例如偏好设置的“快捷键”里，全局快捷键上方放一条提醒横幅“没有打开辅助功能，在其他应用里按不出来”，右边是“去设置”。",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -24713,7 +24713,7 @@
                                               "fontSize": "$w:font-size-sm",
                                               "fontWeight": "normal",
                                               "lineHeight": "$w:line-height-normal",
-                                              "content": "找到 3 份没保存的内容，可以恢复到出问题之前。",
+                                              "content": "找到 3 份没保存的内容，会恢复成新的副本，原来的文件不动。",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -25352,6 +25352,11 @@
                                           "name": "空状态",
                                           "variant": {
                                             "type": "empty"
+                                          },
+                                          "descendants": {
+                                            "w:zAa5E": {
+                                              "content": "“旧书交换”里的文档会放在这里。新建一个，或者把文件拖进来。"
+                                            }
                                           }
                                         }
                                       ]
@@ -25543,7 +25548,7 @@
                       "fontSize": "$w:font-size-md",
                       "fontWeight": "normal",
                       "lineHeight": "$w:line-height-normal",
-                      "content": "写出搜的是什么，方便发现打错字。有筛选条件时，按钮是“清空筛选”；没有时换成“在全部内容里搜索”。",
+                      "content": "写出搜的是什么，方便发现打错字。有筛选条件时，按钮是“清空筛选”。没有筛选时：只在当前位置里搜的，是“在全部内容里搜索”；搜的已经是全部内容的，是“清空搜索”。",
                       "textGrowth": "fixed-width"
                     }
                   ]

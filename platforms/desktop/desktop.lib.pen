@@ -10982,6 +10982,28 @@
                               }
                             },
                             {
+                              "id": "o40w7o",
+                              "type": "ref",
+                              "ref": "g7cQr",
+                              "name": "菜单项 移动到",
+                              "variant": {
+                                "type": "action",
+                                "state": "default"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "L5Hgmh": {
+                                  "icon": "folder-input"
+                                },
+                                "Luw6b": {
+                                  "content": "移动到…"
+                                },
+                                "h24IrO": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
                               "id": "Y1CTHY",
                               "type": "ref",
                               "ref": "g7cQr",
@@ -10997,6 +11019,28 @@
                                 },
                                 "iqYv0": {
                                   "content": "分享到"
+                                }
+                              }
+                            },
+                            {
+                              "id": "C4Xj3O",
+                              "type": "ref",
+                              "ref": "g7cQr",
+                              "name": "菜单项 导出",
+                              "variant": {
+                                "type": "action",
+                                "state": "default"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "L5Hgmh": {
+                                  "icon": "download"
+                                },
+                                "Luw6b": {
+                                  "content": "导出"
+                                },
+                                "h24IrO": {
+                                  "enabled": false
                                 }
                               }
                             },
@@ -11548,7 +11592,7 @@
           "type": "frame",
           "id": "I9Z1l",
           "x": 1800,
-          "y": 3808,
+          "y": 3872,
           "name": "下拉菜单",
           "theme": {
             "mode": "light"
@@ -106606,7 +106650,7 @@
               "fontSize": "$font-size-md",
               "fontWeight": "normal",
               "lineHeight": "$line-height-normal",
-              "content": "只在必须马上决定时使用。按钮写清动作，不写“是 / 否”；回车执行主要操作，Esc 取消；危险操作打开时焦点在“取消”。macOS 主要按钮在最右，第三种选择单独靠左；Windows 主要按钮在左、取消在最右，三个都靠右。宽 400；要放清单或对比时宽 440，太高时只滚动中间，标题和按钮不动。点遮罩不关。",
+              "content": "只在必须马上决定时使用。按钮写清动作，不写“是 / 否”；回车执行主要操作，Esc 取消；危险操作打开时焦点在“取消”。macOS 主要按钮在最右，第三种选择单独靠左；Windows 主要按钮在左、取消在最右，三个都靠右。宽 400；要放清单或对比时宽 440，太高时只滚动中间，标题和按钮不动。清单每行最前面能勾选，默认全勾，按钮写份数，例如“保存 3 份”，数字跟着勾选变，一份都没勾时按钮置灰；只给人看的清单，把复选框隐藏。点遮罩不关。",
               "textGrowth": "fixed-width"
             },
             {
@@ -107476,6 +107520,21 @@
                                   "alignItems": "center",
                                   "children": [
                                     {
+                                      "id": "iCPy0",
+                                      "type": "ref",
+                                      "ref": "sySdr",
+                                      "name": "复选框",
+                                      "variant": {
+                                        "value": "on",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "YnKJX": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
                                       "type": "icon",
                                       "id": "WHTov",
                                       "name": "图标",
@@ -107501,13 +107560,13 @@
                                     {
                                       "type": "text",
                                       "id": "E5MBa",
-                                      "name": "时间",
+                                      "name": "说明",
                                       "fill": "$color-text-secondary",
                                       "fontFamily": "$font-family-sans",
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "刚刚改过"
+                                      "content": "磁盘空间不足"
                                     }
                                   ]
                                 },
@@ -107524,6 +107583,21 @@
                                   ],
                                   "alignItems": "center",
                                   "children": [
+                                    {
+                                      "id": "LiptR",
+                                      "type": "ref",
+                                      "ref": "sySdr",
+                                      "name": "复选框",
+                                      "variant": {
+                                        "value": "on",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "YnKJX": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
                                     {
                                       "type": "icon",
                                       "id": "MNP8d",
@@ -107550,20 +107624,20 @@
                                     {
                                       "type": "text",
                                       "id": "TfbGH",
-                                      "name": "时间",
+                                      "name": "说明",
                                       "fill": "$color-text-secondary",
                                       "fontFamily": "$font-family-sans",
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "12 分钟前"
+                                      "content": "磁盘空间不足"
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
                                   "id": "SQgtB",
-                                  "name": "文档 预算表",
+                                  "name": "文档 未命名",
                                   "width": "fill_container",
                                   "height": 32,
                                   "gap": "$space-2",
@@ -107573,6 +107647,21 @@
                                   ],
                                   "alignItems": "center",
                                   "children": [
+                                    {
+                                      "id": "TdWh7",
+                                      "type": "ref",
+                                      "ref": "sySdr",
+                                      "name": "复选框",
+                                      "variant": {
+                                        "value": "on",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "YnKJX": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
                                     {
                                       "type": "icon",
                                       "id": "V7Bjr",
@@ -107593,19 +107682,19 @@
                                       "fontSize": "$font-size-sm",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "预算表",
+                                      "content": "未命名",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
                                       "type": "text",
                                       "id": "h8XYPl",
-                                      "name": "时间",
+                                      "name": "说明",
                                       "fill": "$color-text-secondary",
                                       "fontFamily": "$font-family-sans",
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "昨天 18:05"
+                                      "content": "还没起名"
                                     }
                                   ]
                                 }
@@ -107662,7 +107751,7 @@
                                   "id": "otgxo",
                                   "type": "ref",
                                   "ref": "Vkfa6",
-                                  "name": "全部保存",
+                                  "name": "保存",
                                   "variant": {
                                     "type": "primary",
                                     "size": "md",
@@ -107670,7 +107759,7 @@
                                   },
                                   "descendants": {
                                     "LzHRt": {
-                                      "content": "全部保存"
+                                      "content": "保存 3 份"
                                     }
                                   }
                                 }
@@ -108666,6 +108755,21 @@
                                   "alignItems": "center",
                                   "children": [
                                     {
+                                      "id": "W1ccJ",
+                                      "type": "ref",
+                                      "ref": "sySdr",
+                                      "name": "复选框",
+                                      "variant": {
+                                        "value": "on",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "YnKJX": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
                                       "type": "icon",
                                       "id": "wKlWX",
                                       "name": "图标",
@@ -108691,13 +108795,13 @@
                                     {
                                       "type": "text",
                                       "id": "JpmBK",
-                                      "name": "时间",
+                                      "name": "说明",
                                       "fill": "$color-text-secondary",
                                       "fontFamily": "$font-family-sans",
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "刚刚改过"
+                                      "content": "磁盘空间不足"
                                     }
                                   ]
                                 },
@@ -108714,6 +108818,21 @@
                                   ],
                                   "alignItems": "center",
                                   "children": [
+                                    {
+                                      "id": "SoPOG",
+                                      "type": "ref",
+                                      "ref": "sySdr",
+                                      "name": "复选框",
+                                      "variant": {
+                                        "value": "on",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "YnKJX": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
                                     {
                                       "type": "icon",
                                       "id": "ZYdHX",
@@ -108740,20 +108859,20 @@
                                     {
                                       "type": "text",
                                       "id": "DnEhV",
-                                      "name": "时间",
+                                      "name": "说明",
                                       "fill": "$color-text-secondary",
                                       "fontFamily": "$font-family-sans",
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "12 分钟前"
+                                      "content": "磁盘空间不足"
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
                                   "id": "fNVFa",
-                                  "name": "文档 预算表",
+                                  "name": "文档 未命名",
                                   "width": "fill_container",
                                   "height": 32,
                                   "gap": "$space-2",
@@ -108763,6 +108882,21 @@
                                   ],
                                   "alignItems": "center",
                                   "children": [
+                                    {
+                                      "id": "zZBC2",
+                                      "type": "ref",
+                                      "ref": "sySdr",
+                                      "name": "复选框",
+                                      "variant": {
+                                        "value": "on",
+                                        "state": "default"
+                                      },
+                                      "descendants": {
+                                        "YnKJX": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
                                     {
                                       "type": "icon",
                                       "id": "f4oSA",
@@ -108783,19 +108917,19 @@
                                       "fontSize": "$font-size-sm",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "预算表",
+                                      "content": "未命名",
                                       "textGrowth": "fixed-width"
                                     },
                                     {
                                       "type": "text",
                                       "id": "l0UcG",
-                                      "name": "时间",
+                                      "name": "说明",
                                       "fill": "$color-text-secondary",
                                       "fontFamily": "$font-family-sans",
                                       "fontSize": "$font-size-xs",
                                       "fontWeight": "normal",
                                       "lineHeight": "$line-height-normal",
-                                      "content": "昨天 18:05"
+                                      "content": "还没起名"
                                     }
                                   ]
                                 }
@@ -108814,7 +108948,7 @@
                                   "id": "I1o4F",
                                   "type": "ref",
                                   "ref": "Vkfa6",
-                                  "name": "全部保存",
+                                  "name": "保存",
                                   "variant": {
                                     "type": "primary",
                                     "size": "md",
@@ -108822,7 +108956,7 @@
                                   },
                                   "descendants": {
                                     "LzHRt": {
-                                      "content": "全部保存"
+                                      "content": "保存 3 份"
                                     }
                                   }
                                 },
